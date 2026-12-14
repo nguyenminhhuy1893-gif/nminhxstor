@@ -1,0 +1,2957 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Công Ty Nguyễn Minh — Hệ Thống Xây Dựng Thương Hiệu & Marketing Tự Động 24/7</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#070B14',
+            slatecard: '#0F172A',
+            gold: '#F59E0B',
+            emeraldai: '#10B981',
+            cyanai: '#06B6D4'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #060A12;
+      color: #F3F4F6;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-gold {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.11), rgba(15, 23, 42, 0.9));
+      border: 1px solid rgba(245, 158, 11, 0.32);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #34D399 0%, #22D3EE 50%, #FBBF24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .pulse-dot {
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      animation: pulse-green 2s infinite;
+    }
+    @keyframes pulse-green {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #090E1A; }
+    ::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #334155; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-emerald-500 selection:text-white">
+
+  <!-- TOAST NOTIFICATION BOX -->
+  <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- ==================== 1. CỔNG ĐĂNG NHẬP (AUTH GATE) ==================== -->
+  <section id="auth-gate" class="min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
+    <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-[-10%] right-[-10%] w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 gap-6 z-10">
+      <!-- Left Brand Overview -->
+      <div class="lg:col-span-6 glass rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
+            CÔNG TY NGUYỄN MINH • AGENCY AI VẬN HÀNH 24/7
+          </div>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight mb-4">
+            <span class="gradient-text">CÔNG TY NGUYỄN MINH</span><br/>
+            Kiến Tạo Thương Hiệu & Marketing Tự Động
+          </h1>
+          <p class="text-gray-400 text-sm sm:text-base leading-relaxed mb-6">
+            Hệ sinh thái xây dựng thương hiệu toàn diện vận hành liên tục 24/7 bởi đội ngũ chuyên gia AI thực chiến dưới sự điều hành tối cao của <strong>Chủ sở hữu Nguyễn Minh</strong>.
+          </p>
+
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-3 text-gray-300">
+              <div class="w-9 h-9 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-comments"></i></div>
+              <span><strong>Tư Vấn AI Trực Tiếp 24/7:</strong> Chat chuyên sâu theo từng ngành nghề & lập chiến lược tức thì.</span>
+            </div>
+            <div class="flex items-center gap-3 text-gray-300">
+              <div class="w-9 h-9 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-swatchbook"></i></div>
+              <span><strong>Studio Logo & Brand Book:</strong> Thiết kế đa bố cục, xem Mockup thực tế & xuất Cẩm nang thương hiệu.</span>
+            </div>
+            <div class="flex items-center gap-3 text-gray-300">
+              <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-crown"></i></div>
+              <span><strong>Phòng Điều Hành CEO:</strong> Quản trị nhân sự AI, duyệt đơn đăng ký & can thiệp hội thoại trực tiếp.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-5 border-t border-gray-800 flex items-center justify-between text-xs text-gray-400">
+          <span><i class="fa-solid fa-shield-halved text-emerald-400 mr-1"></i> Bản quyền © Công ty Nguyễn Minh</span>
+          <span>Hệ thống AI: <strong class="text-emerald-400">Trực tuyến 24/7</strong></span>
+        </div>
+      </div>
+
+      <!-- Right Auth Form -->
+      <div class="lg:col-span-6 glass rounded-3xl p-6 sm:p-8 flex flex-col justify-center">
+        <div class="grid grid-cols-2 gap-2 p-1.5 bg-gray-950/90 rounded-2xl border border-gray-800 mb-6">
+          <button type="button" id="tab-role-client" onclick="switchAuthRole('client')" class="py-2.5 px-3 rounded-xl text-sm font-semibold transition-all bg-emerald-600 text-white shadow-lg">
+            <i class="fa-solid fa-user-tie mr-1.5"></i> Khách Hàng
+          </button>
+          <button type="button" id="tab-role-owner" onclick="switchAuthRole('owner')" class="py-2.5 px-3 rounded-xl text-sm font-semibold transition-all text-gray-400 hover:text-white">
+            <i class="fa-solid fa-crown text-amber-400 mr-1.5"></i> Chủ Sở Hữu (CEO)
+          </button>
+        </div>
+
+        <!-- CLIENT AUTH -->
+        <div id="client-auth-box">
+          <div class="flex items-center justify-between mb-4">
+            <h2 id="client-auth-title" class="text-xl font-bold text-white">Đăng Nhập Khách Hàng</h2>
+            <button type="button" onclick="toggleClientMode()" id="client-mode-toggle" class="text-xs text-cyan-400 hover:underline font-medium">
+              Chưa có tài khoản? Đăng ký ngay
+            </button>
+          </div>
+
+          <form id="client-login-form" onsubmit="handleClientAuth(event)" class="space-y-4">
+            <div id="client-name-field" class="hidden">
+              <label class="block text-xs font-medium text-gray-400 mb-1.5">Họ và Tên / Tên Doanh Nghiệp</label>
+              <input type="text" id="client-fullname" placeholder="VD: Lê Minh Tuấn - Tuấn Coffee" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-gray-400 mb-1.5">Email hoặc Tên đăng nhập</label>
+              <input type="text" id="client-username" required placeholder="khachhang@nguyenminh.vn" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-gray-400 mb-1.5">Mật khẩu</label>
+              <input type="password" id="client-password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+            </div>
+
+            <button type="submit" id="client-submit-btn" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-gray-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-all">
+              Vào Không Gian Xây Dựng Thương Hiệu <i class="fa-solid fa-arrow-right ml-1.5"></i>
+            </button>
+          </form>
+
+          <div class="mt-4 pt-4 border-t border-gray-800/80 flex items-center justify-between">
+            <span class="text-xs text-gray-400">Trải nghiệm nhanh cho khách:</span>
+            <button type="button" onclick="quickFillClient()" class="px-3 py-1.5 rounded-lg bg-gray-800 hover:bg-gray-700 text-xs font-medium text-emerald-400 transition">
+              <i class="fa-solid fa-bolt mr-1"></i> Điền Tài Khoản Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- OWNER / CEO AUTH -->
+        <div id="owner-auth-box" class="hidden">
+          <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-4 flex items-start gap-3">
+            <i class="fa-solid fa-key text-amber-400 mt-0.5"></i>
+            <div class="text-xs text-amber-200/90 leading-relaxed">
+              <strong>Cổng Quản Trị Đặc Quyền Chủ Sở Hữu (CEO Nguyễn Minh):</strong> Khu vực bảo mật cao, chỉ dành riêng cho Chủ tịch. Vui lòng nhập đúng tài khoản & mật khẩu được cấp riêng.
+            </div>
+          </div>
+
+          <form onsubmit="handleOwnerAuth(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-medium text-gray-400 mb-1.5">Tài khoản Chủ Sở Hữu</label>
+              <input type="text" id="owner-username" required placeholder="ceo_admin" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-amber-500/40 text-white text-sm focus:outline-none focus:border-amber-400">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-gray-400 mb-1.5">Mật khẩu Bảo Mật CEO</label>
+              <input type="password" id="owner-password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-amber-500/40 text-white text-sm focus:outline-none focus:border-amber-400">
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-gray-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 transition-all">
+              <i class="fa-solid fa-unlock-keyhole mr-1.5"></i> Đăng Nhập Phòng Điều Hành CEO
+            </button>
+          </form>
+
+          <div class="mt-4 pt-4 border-t border-gray-800/80 flex items-center justify-between">
+            <span class="text-xs text-gray-400">Truy cập nhanh quyền Chủ tịch:</span>
+            <button type="button" onclick="quickFillOwner()" class="px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-xs font-semibold text-amber-300 transition">
+              <i class="fa-solid fa-crown mr-1"></i> Điền Nhanh Tài Khoản CEO
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ỨNG DỤNG CHÍNH (MAIN WORKSPACE) ==================== -->
+  <div id="main-app" class="hidden flex-1 flex flex-col">
+    <!-- Top Executive Navbar -->
+    <header class="sticky top-0 z-40 glass border-b border-gray-800/90 px-4 sm:px-6 py-3">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand Logo -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-400 via-cyan-500 to-amber-400 p-0.5">
+            <div class="w-full h-full bg-gray-950 rounded-[14px] flex items-center justify-center font-display font-extrabold text-sm text-emerald-400">
+              NM
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white">CÔNG TY NGUYỄN MINH</span>
+              <span class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span> AI 24/7 ONLINE
+              </span>
+            </div>
+            <p class="text-[11px] text-gray-400">Nguyễn Minh Brand AI • Automated Marketing Agency</p>
+          </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <nav id="main-nav-tabs" class="flex items-center gap-1.5 bg-gray-950/90 p-1 rounded-2xl border border-gray-800 overflow-x-auto max-w-full">
+          <button onclick="switchMainView('strategy')" data-view="strategy" class="nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap bg-emerald-600 text-white">
+            <i class="fa-solid fa-compass"></i> Chiến Lược & Chat AI
+          </button>
+          <button onclick="switchMainView('logo')" data-view="logo" class="nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap text-gray-400 hover:text-white">
+            <i class="fa-solid fa-pen-nib"></i> Studio Logo & Brand Book
+          </button>
+          <button onclick="switchMainView('marketing')" data-view="marketing" class="nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap text-gray-400 hover:text-white">
+            <i class="fa-solid fa-bullhorn"></i> Marketing Tự Động
+          </button>
+          <button onclick="switchMainView('products')" data-view="products" class="nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap text-gray-400 hover:text-white">
+            <i class="fa-solid fa-store text-emerald-400"></i> Sản Phẩm & Mua Hàng
+          </button>
+          <button onclick="switchMainView('pricing')" data-view="pricing" class="nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap text-gray-400 hover:text-white">
+            <i class="fa-solid fa-gem text-cyan-400"></i> Gói Dịch Vụ
+          </button>
+          <!-- Owner Exclusive Tab -->
+          <button id="ceo-nav-btn" onclick="switchMainView('ceo')" data-view="ceo" class="hidden nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 whitespace-nowrap text-amber-400 hover:bg-amber-500/10 border border-amber-500/30">
+            <i class="fa-solid fa-crown"></i> Phòng Điều Hành CEO
+            <span id="ceo-pending-badge" class="hidden px-1.5 py-0.2 rounded-full bg-red-500 text-white text-[10px] font-extrabold">0</span>
+          </button>
+        </nav>
+
+        <!-- User Profile & Logout -->
+        <div class="flex items-center gap-3">
+          <div class="text-right hidden md:block">
+            <div id="header-user-name" class="text-xs font-bold text-white">Khách Hàng</div>
+            <div class="flex items-center justify-end gap-1.5">
+              <span id="header-user-plan" class="px-2 py-0.5 rounded-md bg-gray-800 text-[10px] font-bold text-cyan-400">Gói Khởi Nghiệp</span>
+            </div>
+          </div>
+          <button type="button" onclick="toggleAmbientMusic()" id="header-music-btn" title="Bật/Tắt nhạc nền thư giãn" class="px-2.5 py-2 rounded-xl bg-gray-800/90 hover:bg-emerald-500/20 hover:text-emerald-400 text-gray-300 text-xs font-semibold border border-gray-700 transition flex items-center gap-1.5">
+            <i class="fa-solid fa-music"></i> <span id="header-music-label" class="hidden xl:inline">Nhạc Nền</span>
+          </button>
+          <button type="button" onclick="openApiConfigModal()" title="Cấu hình API Key & Hệ thống" class="px-2.5 py-2 rounded-xl bg-gray-800/90 hover:bg-cyan-500/20 hover:text-cyan-400 text-gray-300 text-xs font-semibold border border-gray-700 transition flex items-center gap-1.5">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+          <button onclick="logout()" class="px-3 py-2 rounded-xl bg-gray-800/90 hover:bg-red-500/20 hover:text-red-400 text-gray-300 text-xs font-semibold border border-gray-700 transition flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i> <span class="hidden sm:inline">Đăng xuất</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Live AI Workforce Ticker Strip -->
+    <div class="bg-gray-950/90 border-b border-gray-800/80 px-4 py-2">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4 text-xs overflow-x-auto whitespace-nowrap">
+        <div class="flex items-center gap-2 text-cyan-400 font-semibold shrink-0">
+          <i class="fa-solid fa-microchip"></i> Đội Ngũ AI Trực 24/7:
+        </div>
+        <div id="live-staff-strip" class="flex items-center gap-3 text-gray-300"></div>
+        <div id="ceo-directive-banner" class="hidden text-amber-400 font-semibold shrink-0">
+          <i class="fa-solid fa-bullhorn mr-1"></i> Chỉ thị CEO đang kích hoạt!
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6 space-y-6">
+
+      <!-- ==================== VIEW 1: CHIẾN LƯỢC THƯƠNG HIỆU & CHAT TRỰC TIẾP VỚI CHUYÊN GIA AI ==================== -->
+      <section id="view-strategy" class="space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left Column: Brand Profile Form -->
+          <div class="lg:col-span-5 glass rounded-3xl p-6 space-y-4 h-fit">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Hồ Sơ Doanh Nghiệp</span>
+              <h2 class="font-display text-xl font-bold text-white mt-1">Phân Tích Chiến Lược Tự Động</h2>
+              <p class="text-xs text-gray-400 mt-1">Điền lĩnh vực kinh doanh để đội ngũ AI lập bản đồ định vị, bảng màu và lộ trình 90 ngày tối ưu nhất.</p>
+            </div>
+
+            <form id="brand-consult-form" onsubmit="generateBrandStrategy(event)" class="space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1">Tên Thương Hiệu Dự Kiến (hoặc để AI gợi ý)</label>
+                <input type="text" id="brand-name-input" placeholder="VD: Mộc Nhiên Coffee, Lumina Tech..." class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1">Lĩnh Vực / Ngành Hàng Kinh Doanh *</label>
+                <select id="brand-niche-select" onchange="handleNicheChange()" class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+                  <option value="F&B - Cà phê, Trà sữa & Nhà hàng">F&B — Cà phê, Trà sữa & Nhà hàng</option>
+                  <option value="Thời trang & Phụ kiện thiết kế">Thời trang & Phụ kiện thiết kế</option>
+                  <option value="Mỹ phẩm, Spa & Chăm sóc sắc đẹp">Mỹ phẩm, Spa & Chăm sóc sắc đẹp</option>
+                  <option value="Công nghệ, Phần mềm & AI">Công nghệ, Phần mềm & AI</option>
+                  <option value="Giáo dục, Đào tạo & Kỹ năng">Giáo dục, Đào tạo & Kỹ năng</option>
+                  <option value="Bất động sản & Nội thất kiến trúc">Bất động sản & Nội thất kiến trúc</option>
+                  <option value="Thương mại điện tử & Bán lẻ">Thương mại điện tử & Bán lẻ</option>
+                  <option value="custom">Lĩnh vực khác (Tự nhập bên dưới)...</option>
+                </select>
+                <input type="text" id="brand-niche-custom" placeholder="Nhập ngành nghề cụ thể của bạn..." class="hidden mt-2 w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-cyan-500/50 text-white text-sm focus:outline-none focus:border-cyan-400">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1">Khách Hàng Mục Tiêu & Điểm Khác Biệt *</label>
+                <textarea id="brand-audience-input" rows="3" required placeholder="VD: Giới trẻ văn phòng 22-35 tuổi thích không gian xanh, cà phê đặc sản rang mộc, giá tầm trung..." class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500"></textarea>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-gray-300 mb-1">Phong Cách Thương Hiệu</label>
+                  <select id="brand-vibe-select" class="w-full px-3 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+                    <option value="Tối giản & Tinh tế (Minimalist)">Tối giản & Tinh tế</option>
+                    <option value="Sang trọng & Đẳng cấp (Luxury)">Sang trọng & Đẳng cấp</option>
+                    <option value="Trẻ trung & Năng động (Modern)">Trẻ trung & Năng động</option>
+                    <option value="Công nghệ & Tương lai (Tech)">Công nghệ & Tương lai</option>
+                    <option value="Bản địa & Truyền thống (Heritage)">Bản địa & Truyền thống</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-gray-300 mb-1">Ngân Sách Khởi Đầu</label>
+                  <select id="brand-budget-select" class="w-full px-3 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-500">
+                    <option value="Tinh gọn (< 30 triệu)">Tinh gọn (&lt; 30 triệu)</option>
+                    <option value="Tiêu chuẩn (30 - 100 triệu)">Tiêu chuẩn (30 - 100 triệu)</option>
+                    <option value="Tăng tốc (100 - 300 triệu)">Tăng tốc (100 - 300 triệu)</option>
+                    <option value="Quy mô lớn (> 300 triệu)">Quy mô lớn (&gt; 300 triệu)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" id="btn-run-strategy" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 hover:opacity-95 text-gray-950 font-extrabold text-sm shadow-lg shadow-emerald-500/25 transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Phân Tích Tự Động Bằng AI
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Sub-tabs (Bản Kế Hoạch Chiến Lược vs Phòng Chat Chuyên Gia AI) -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-center gap-2 p-1.5 bg-gray-950/90 rounded-2xl border border-gray-800">
+              <button type="button" id="subtab-plan" onclick="switchStrategySubtab('plan')" class="flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition bg-emerald-600 text-white shadow">
+                <i class="fa-solid fa-file-lines mr-1.5"></i> Phương Án Chiến Lược Tổng Thể
+              </button>
+              <button type="button" id="subtab-chat" onclick="switchStrategySubtab('chat')" class="flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition text-gray-400 hover:text-white flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-headset text-cyan-400"></i> Chat Trực Tiếp Chuyên Gia AI 24/7
+              </button>
+            </div>
+
+            <!-- SUBTAB A: STRATEGY RESULT -->
+            <div id="strategy-panel-plan" class="space-y-4">
+              <div id="ai-working-box" class="hidden glass rounded-3xl p-6 border border-cyan-500/30">
+                <div class="flex items-center gap-3 mb-4">
+                  <div class="w-8 h-8 rounded-full border-2 border-cyan-400 border-t-transparent animate-spin"></div>
+                  <div>
+                    <h3 class="font-bold text-white text-sm">Đội Ngũ Chuyên Gia AI Công Ty Nguyễn Minh Đang Họp...</h3>
+                    <p id="ai-working-step" class="text-xs text-cyan-400">Đang phân tích dữ liệu ngành hàng và đối thủ...</p>
+                  </div>
+                </div>
+                <div class="w-full bg-gray-800 rounded-full h-2 overflow-hidden">
+                  <div id="ai-working-bar" class="bg-gradient-to-r from-emerald-400 to-cyan-400 h-2 rounded-full transition-all duration-500" style="width: 25%"></div>
+                </div>
+              </div>
+
+              <div id="strategy-empty-state" class="glass rounded-3xl p-8 text-center flex flex-col items-center justify-center min-h-[420px]">
+                <div class="w-16 h-16 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-2xl mb-4">
+                  <i class="fa-solid fa-chess-queen"></i>
+                </div>
+                <h3 class="font-display text-lg font-bold text-white mb-2">Kiến Tạo Thương Hiệu Độc Bản Của Bạn</h3>
+                <p class="text-sm text-gray-400 max-w-md mb-6">
+                  Nhập thông tin ngành hàng bên trái và bấm <strong>"Phân Tích Tự Động Bằng AI"</strong>, hoặc chuyển sang tab <strong>"Chat Trực Tiếp Chuyên Gia AI"</strong> để hỏi đáp chuyên sâu 1-1.
+                </p>
+                <div class="grid grid-cols-3 gap-3 w-full max-w-lg text-left">
+                  <div class="p-3 rounded-2xl bg-gray-900/80 border border-gray-800">
+                    <div class="text-emerald-400 text-xs font-bold mb-1">01. Định Vị Lõi</div>
+                    <div class="text-[11px] text-gray-400">Tên, Slogan & USP</div>
+                  </div>
+                  <div class="p-3 rounded-2xl bg-gray-900/80 border border-gray-800">
+                    <div class="text-cyan-400 text-xs font-bold mb-1">02. Bảng Màu</div>
+                    <div class="text-[11px] text-gray-400">Hệ màu tâm lý học</div>
+                  </div>
+                  <div class="p-3 rounded-2xl bg-gray-900/80 border border-gray-800">
+                    <div class="text-amber-400 text-xs font-bold mb-1">03. Lộ Trình 90d</div>
+                    <div class="text-[11px] text-gray-400">Tối ưu ngân sách</div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="strategy-result-box" class="hidden space-y-4">
+                <div class="glass rounded-3xl p-6 border border-emerald-500/30">
+                  <div class="flex flex-wrap items-start justify-between gap-4">
+                    <div>
+                      <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-bold mb-2">
+                        <i class="fa-solid fa-circle-check"></i> PHƯƠNG ÁN THƯƠNG HIỆU TỐI ƯU
+                      </div>
+                      <h3 id="res-brand-title" class="font-display text-2xl sm:text-3xl font-extrabold text-white">Tên Thương Hiệu</h3>
+                      <p id="res-brand-slogan" class="text-cyan-400 font-medium italic text-sm mt-1">"Slogan định vị thương hiệu"</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                      <button onclick="sendToLogoStudio()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-xs shadow transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-nib"></i> Tạo Logo Ngay
+                      </button>
+                      <button onclick="exportBrandBook()" class="px-3.5 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-gray-950 font-bold text-xs shadow transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open"></i> Xuất Brand Book
+                      </button>
+                    </div>
+                  </div>
+
+                  <div id="res-ceo-note" class="hidden mt-4 p-3.5 rounded-2xl bg-amber-500/15 border border-amber-500/40 text-xs text-amber-200">
+                    <div class="font-bold text-amber-400 mb-1"><i class="fa-solid fa-crown mr-1"></i> Chỉ Đạo Trực Tiếp Từ Chủ Sở Hữu / CEO Nguyễn Minh:</div>
+                    <p id="res-ceo-note-text"></p>
+                  </div>
+                </div>
+
+                <div class="glass rounded-3xl p-6 space-y-4">
+                  <div id="res-strategy-content" class="space-y-3 text-sm text-gray-200 leading-relaxed"></div>
+                  <div class="pt-4 border-t border-gray-800">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3">Hệ Màu Nhận Diện Đề Xuất</h4>
+                    <div id="res-color-palette" class="grid grid-cols-3 gap-3"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SUBTAB B: LIVE AI EXPERT CHAT 24/7 -->
+            <div id="strategy-panel-chat" class="hidden glass rounded-3xl p-5 flex flex-col h-[540px]">
+              <div class="pb-3 border-b border-gray-800 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 pulse-dot"></span>
+                  <span class="text-xs font-bold text-white">Chọn Chuyên Gia AI Tư Vấn:</span>
+                </div>
+                <select id="chat-expert-select" onchange="onChangeChatExpert()" class="px-3 py-1.5 rounded-xl bg-gray-900 border border-cyan-500/40 text-xs font-semibold text-cyan-300 focus:outline-none">
+                </select>
+              </div>
+
+              <div id="expert-chat-messages" class="flex-1 overflow-y-auto py-4 space-y-3 pr-1">
+              </div>
+
+              <div class="pb-2 flex gap-1.5 overflow-x-auto whitespace-nowrap">
+                <button type="button" onclick="sendQuickChat('Gợi ý giúp tôi 5 tên thương hiệu hay và dễ nhớ cho lĩnh vực của tôi')" class="px-2.5 py-1 rounded-lg bg-gray-800/90 hover:bg-gray-700 text-[11px] text-gray-300 border border-gray-700">
+                  💡 Gợi ý 5 tên thương hiệu
+                </button>
+                <button type="button" onclick="sendQuickChat('Làm sao để cạnh tranh với đối thủ lớn khi ngân sách khởi đầu hạn chế?')" class="px-2.5 py-1 rounded-lg bg-gray-800/90 hover:bg-gray-700 text-[11px] text-gray-300 border border-gray-700">
+                  🎯 Chiến thuật ngách vốn ít
+                </button>
+                <button type="button" onclick="sendQuickChat('Đề xuất phễu thu hút 100 khách hàng đầu tiên trong 14 ngày')" class="px-2.5 py-1 rounded-lg bg-gray-800/90 hover:bg-gray-700 text-[11px] text-gray-300 border border-gray-700">
+                  🚀 Phễu 100 khách đầu tiên
+                </button>
+              </div>
+
+              <form onsubmit="handleExpertChatSubmit(event)" class="pt-2 border-t border-gray-800 flex gap-2">
+                <input type="text" id="expert-chat-input" placeholder="Đặt câu hỏi cho chuyên gia AI của Công ty Nguyễn Minh..." class="flex-1 px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyan-400">
+                <button type="submit" id="btn-send-chat" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 text-gray-950 font-extrabold text-xs shadow transition">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: STUDIO LOGO, MOCKUP THỰC TẾ & BRAND BOOK ==================== -->
+      <section id="view-logo" class="hidden space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-5 glass rounded-3xl p-6 space-y-4 h-fit">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">IRIS-03 • Creative & Brand Identity</span>
+              <h2 class="font-display text-xl font-bold text-white mt-1">Studio Thiết Kế Logo & Brand Book</h2>
+              <p class="text-xs text-gray-400 mt-1">Tùy chỉnh biểu tượng, bố cục, màu sắc và xuất trọn bộ Cẩm nang Thương hiệu (Brand Guidelines).</p>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1">Tên Thương Hiệu Trên Logo</label>
+                <input type="text" id="logo-brand-text" value="NGUYỄN MINH" oninput="renderLiveLogos()" class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm font-bold focus:outline-none focus:border-amber-400">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1">Khẩu Hiệu Phụ (Tagline)</label>
+                <input type="text" id="logo-tagline-text" value="BRAND & MARKETING AI" oninput="renderLiveLogos()" class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-400">
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-gray-300 mb-1">Kho Biểu Tượng (Motif)</label>
+                  <select id="logo-icon-select" onchange="renderLiveLogos()" class="w-full px-3 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-400">
+                    <option value="crown">Vương Miện / Đỉnh Cao</option>
+                    <option value="diamond">Kim Cương / Sang Trọng</option>
+                    <option value="flame">Ngọn Lửa / Bứt Phá</option>
+                    <option value="leaf">Lá Xanh / Thiên Nhiên</option>
+                    <option value="ai">Mạch Trí Tuệ AI / Tech</option>
+                    <option value="coffee">Tách Cà Phê / F&B</option>
+                    <option value="fashion">Chữ Lồng Thời Trang</option>
+                    <option value="building">Kiến Trúc / Bất Động Sản</option>
+                    <option value="geometric">Hình Học Tối Giản</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-gray-300 mb-1">Bố Cục Logo</label>
+                  <select id="logo-layout-select" onchange="renderLiveLogos()" class="w-full px-3 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-400">
+                    <option value="stacked">Icon Trên Chữ (Chuẩn)</option>
+                    <option value="horizontal">Icon Cạnh Chữ (Ngang)</option>
+                    <option value="emblem">Huy Hiệu Tròn Đóng Khung</option>
+                    <option value="monogram">Monogram Chữ Lồng</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-1.5">Bảng Màu Thương Hiệu</label>
+                <div class="grid grid-cols-5 gap-2">
+                  <button type="button" onclick="setLogoColors('#10B981', '#06B6D4', '#090D16')" class="h-10 rounded-xl border-2 border-white/25 hover:scale-105 transition" style="background: linear-gradient(135deg, #10B981, #06B6D4)" title="Ngọc Lục Bảo & Cyan"></button>
+                  <button type="button" onclick="setLogoColors('#F59E0B', '#FDE68A', '#0F172A')" class="h-10 rounded-xl border-2 border-white/25 hover:scale-105 transition" style="background: linear-gradient(135deg, #F59E0B, #FDE68A)" title="Vàng Kim Hoàng Gia"></button>
+                  <button type="button" onclick="setLogoColors('#EC4899', '#8B5CF6', '#111827')" class="h-10 rounded-xl border-2 border-white/25 hover:scale-105 transition" style="background: linear-gradient(135deg, #EC4899, #8B5CF6)" title="Hồng Tím Sáng Tạo"></button>
+                  <button type="button" onclick="setLogoColors('#38BDF8', '#2563EB', '#0B1120')" class="h-10 rounded-xl border-2 border-white/25 hover:scale-105 transition" style="background: linear-gradient(135deg, #38BDF8, #2563EB)" title="Xanh Doanh Nghiệp"></button>
+                  <button type="button" onclick="setLogoColors('#F97316', '#EF4444', '#18181B')" class="h-10 rounded-xl border-2 border-white/25 hover:scale-105 transition" style="background: linear-gradient(135deg, #F97316, #EF4444)" title="Cam Đỏ Năng Lượng"></button>
+                </div>
+              </div>
+
+              <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button type="button" onclick="exportBrandBook()" class="py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:opacity-95 text-gray-950 font-extrabold text-xs shadow-lg transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-book-open"></i> Xuất Cẩm Nang Brand Book
+                </button>
+                <button type="button" onclick="generateAILogoConcept()" id="btn-ai-logo-img" class="py-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:opacity-95 text-gray-950 font-extrabold text-xs shadow-lg transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-wand-sparkles"></i> Vẽ Artwork Logo AI
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <div class="glass rounded-3xl p-6">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-display font-bold text-base sm:text-lg text-white">3 Biến Thể Logo Vector Độc Bản</h3>
+                <span class="text-xs text-emerald-400 font-medium"><i class="fa-solid fa-check-double mr-1"></i> Chuẩn in ấn SVG</span>
+              </div>
+              <div id="logo-variants-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+            </div>
+
+            <div class="glass rounded-3xl p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="font-display font-bold text-base text-white"><i class="fa-solid fa-layer-group text-cyan-400 mr-1.5"></i>Xem Trước Mockup Ứng Dụng Thực Tế</h3>
+                  <p class="text-xs text-gray-400">Hiển thị trực quan logo của bạn trên Danh thiếp, Biển hiệu công ty và Trang mạng xã hội.</p>
+                </div>
+              </div>
+              <div id="logo-mockup-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+            </div>
+
+            <div class="glass rounded-3xl p-6">
+              <div class="flex items-center justify-between mb-3">
+                <div>
+                  <h4 class="font-bold text-white text-sm">Phác Thảo Nghệ Thuật AI (3D / Luxury Concept)</h4>
+                  <p class="text-xs text-gray-400">Bấm "Vẽ Artwork Logo AI" để IRIS-03 dựng bản phối 3D nghệ thuật hoặc Vector dự phòng.</p>
+                </div>
+              </div>
+              <div id="ai-logo-render-area" class="min-h-[180px] rounded-2xl bg-gray-950/90 border border-dashed border-gray-800 flex flex-col items-center justify-center p-4 text-center">
+                <i class="fa-regular fa-image text-2xl text-gray-600 mb-2"></i>
+                <p class="text-xs text-gray-500">Chưa có bản vẽ AI nào được tạo trong phiên này.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: MARKETING TỰ ĐỘNG 24/7 ==================== -->
+      <section id="view-marketing" class="hidden space-y-6">
+        <div class="glass rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">PULSE-04 • Auto-Marketing & Content AI</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Chiến Dịch Marketing & Nội Dung Tự Động</h2>
+            <p class="text-xs sm:text-sm text-gray-400 mt-1">Tự động sản xuất bài đăng mạng xã hội, kịch bản video ngắn TikTok/Reels và lịch trình phủ sóng 7 ngày.</p>
+          </div>
+          <button onclick="generateAutoMarketing()" id="btn-gen-marketing" class="px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 hover:opacity-95 text-gray-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+            <i class="fa-solid fa-rocket"></i> Kích Hoạt AI Viết Chiến Dịch Ngay
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="glass rounded-3xl p-5 border border-gray-800 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-400 text-xs font-bold"><i class="fa-brands fa-facebook mr-1"></i> Bài Đăng Ra Mắt</span>
+                <span class="text-[11px] text-gray-500">Tự động 24/7</span>
+              </div>
+              <h4 class="font-bold text-white text-sm mb-2">Thông Cáo Khai Trương & Câu Chuyện Thương Hiệu</h4>
+              <p id="mkt-post-1" class="text-xs text-gray-300 leading-relaxed whitespace-pre-line">Bấm "Kích Hoạt AI Viết Chiến Dịch Ngay" để PULSE-04 biên soạn bài đăng Facebook/Fanpage chuẩn thu hút khách hàng cho thương hiệu của bạn.</p>
+            </div>
+            <button onclick="copyTextById('mkt-post-1')" class="mt-4 w-full py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-xs font-semibold text-gray-300 transition">
+              <i class="fa-regular fa-copy mr-1"></i> Sao chép nội dung
+            </button>
+          </div>
+
+          <div class="glass rounded-3xl p-5 border border-gray-800 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-pink-500/15 text-pink-400 text-xs font-bold"><i class="fa-brands fa-tiktok mr-1"></i> Kịch Bản TikTok / Reels</span>
+                <span class="text-[11px] text-gray-500">Hook 3 giây đầu</span>
+              </div>
+              <h4 class="font-bold text-white text-sm mb-2">Video Viral Thu Hút Khách Hàng Mục Tiêu</h4>
+              <p id="mkt-post-2" class="text-xs text-gray-300 leading-relaxed whitespace-pre-line">Kịch bản phân cảnh 30s kèm lời thoại giữ chân người xem và kêu gọi hành động (CTA) mạnh mẽ sẽ xuất hiện tại đây.</p>
+            </div>
+            <button onclick="copyTextById('mkt-post-2')" class="mt-4 w-full py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-xs font-semibold text-gray-300 transition">
+              <i class="fa-regular fa-copy mr-1"></i> Sao chép kịch bản
+            </button>
+          </div>
+
+          <div class="glass rounded-3xl p-5 border border-gray-800 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold"><i class="fa-solid fa-calendar-check mr-1"></i> Lộ Trình 7 Ngày</span>
+                <span class="text-[11px] text-gray-500">Tối ưu chuyển đổi</span>
+              </div>
+              <h4 class="font-bold text-white text-sm mb-2">Kế Hoạch Phủ Sóng Đa Kênh Tuần Đầu</h4>
+              <p id="mkt-post-3" class="text-xs text-gray-300 leading-relaxed whitespace-pre-line">Lịch trình đăng bài, chạy quảng cáo tiếp cận và chương trình ưu đãi phễu khách hàng đầu tiên.</p>
+            </div>
+            <button onclick="copyTextById('mkt-post-3')" class="mt-4 w-full py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-xs font-semibold text-gray-300 transition">
+              <i class="fa-regular fa-copy mr-1"></i> Sao chép lộ trình
+            </button>
+          </div>
+        </div>
+
+        <div class="glass rounded-3xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display font-bold text-base text-white"><i class="fa-solid fa-clock-rotate-left text-amber-400 mr-2"></i>Kho Chiến Dịch Đã Tạo & Xuất Báo Cáo</h3>
+              <p class="text-xs text-gray-400">Lưu tự động các chiến dịch để tái sử dụng hoặc xuất file Markdown (.md) triển khai cho đội ngũ.</p>
+            </div>
+            <button type="button" onclick="exportMarketingMarkdown()" class="px-4 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500 text-emerald-300 hover:text-gray-950 font-bold text-xs border border-emerald-500/40 transition">
+              <i class="fa-solid fa-file-export mr-1.5"></i> Xuất Chiến Dịch (.MD)
+            </button>
+          </div>
+          <div id="mkt-history-list" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            <div class="p-4 rounded-2xl bg-gray-900/80 border border-gray-800 text-gray-400">
+              Chưa có chiến dịch nào được lưu trong phiên này. Hãy bấm <strong>"Kích Hoạt AI Viết Chiến Dịch Ngay"</strong> để bắt đầu.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3B: CỬA HÀNG SẢN PHẨM & ĐẶT MUA VỀ ADMIN ==================== -->
+      <section id="view-products" class="hidden space-y-6">
+        <div class="glass rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">STOREFRONT • ĐỒNG BỘ TỨC THÌ VỀ TÀI KHOẢN ADMIN</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Danh Mục Sản Phẩm & Dịch Vụ Thương Hiệu</h2>
+            <p class="text-xs sm:text-sm text-gray-400 mt-1">Khi khách hàng bấm <strong>Mua Ngay</strong>, đơn hàng sẽ lập tức đẩy về <strong>Tài khoản Admin / CEO</strong> để theo dõi, duyệt hoặc từ chối.</p>
+          </div>
+          <div class="px-3.5 py-2 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-300 font-semibold">
+            <i class="fa-solid fa-bell mr-1.5 text-emerald-400"></i> Thông báo đơn hàng: Real-time về Admin
+          </div>
+        </div>
+
+        <div id="store-products-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+
+        <div class="glass rounded-3xl p-6">
+          <h3 class="font-display font-bold text-base text-white mb-3"><i class="fa-solid fa-bag-shopping text-cyan-400 mr-2"></i>Đơn Sản Phẩm Của Bạn</h3>
+          <div id="client-product-orders-list" class="space-y-2.5 text-xs">
+            <p class="text-gray-400">Bạn chưa đặt mua sản phẩm nào.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 4: GÓI DỊCH VỤ ==================== -->
+      <section id="view-pricing" class="hidden space-y-6">
+        <div class="glass rounded-3xl p-6 text-center max-w-3xl mx-auto">
+          <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-400 text-xs font-bold">BẢNG GIÁ DỊCH VỤ CÔNG TY NGUYỄN MINH</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-2">Nâng Cấp Gói Xây Dựng Thương Hiệu Toàn Diện</h2>
+          <p class="text-xs sm:text-sm text-gray-400 mt-2">Chọn gói phù hợp và gửi yêu cầu đăng ký. Bộ phận Chủ sở hữu (CEO Nguyễn Minh) sẽ trực tiếp xem xét và phê duyệt kích hoạt đặc quyền cho bạn.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass rounded-3xl p-6 border border-gray-800 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold text-gray-400 uppercase">Gói Khởi Nghiệp</div>
+              <div class="font-display text-3xl font-extrabold text-white mt-2">Miễn Phí</div>
+              <p class="text-xs text-gray-400 mt-1">Dành cho cá nhân trải nghiệm hệ thống AI 24/7.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-gray-300">
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Tư vấn chiến lược thương hiệu cơ bản</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Chat trực tiếp với 5 chuyên gia AI 24/7</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Tạo & tải Logo Vector SVG tiêu chuẩn</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Xuất Cẩm nang Brand Book cơ bản</li>
+              </ul>
+            </div>
+            <button type="button" disabled class="mt-6 w-full py-3 rounded-xl bg-gray-800 text-gray-400 font-bold text-xs cursor-default">
+              Đang Sử Dụng Mặc Định
+            </button>
+          </div>
+
+          <div class="glass rounded-3xl p-6 border-2 border-emerald-500/60 relative flex flex-col justify-between shadow-xl shadow-emerald-500/10">
+            <div class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-emerald-500 text-gray-950 text-[10px] font-extrabold">PHỔ BIẾN NHẤT</div>
+            <div>
+              <div class="text-xs font-bold text-emerald-400 uppercase">Gói Tăng Trưởng</div>
+              <div class="font-display text-3xl font-extrabold text-white mt-2">499.000đ <span class="text-xs font-normal text-gray-400">/ trọn gói</span></div>
+              <p class="text-xs text-gray-400 mt-1">Tối ưu cho Startup & Cửa hàng mới ra mắt.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-gray-200">
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Toàn bộ tính năng Gói Khởi Nghiệp</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Thiết kế Artwork Logo 3D độc bản bằng AI</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Trọn bộ chiến dịch Marketing 30 ngày</li>
+                <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Ưu tiên xử lý tốc độ cao 24/7</li>
+              </ul>
+            </div>
+            <button type="button" onclick="requestPlanUpgrade('Gói Tăng Trưởng', 499000)" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:opacity-95 text-gray-950 font-extrabold text-xs shadow-lg transition">
+              <i class="fa-solid fa-paper-plane mr-1"></i> Gửi Yêu Cầu Đăng Ký
+            </button>
+          </div>
+
+          <div class="glass-gold rounded-3xl p-6 flex flex-col justify-between shadow-xl shadow-amber-500/10">
+            <div>
+              <div class="text-xs font-bold text-amber-400 uppercase"><i class="fa-solid fa-crown mr-1"></i> Gói Độc Quyền Toàn Diện</div>
+              <div class="font-display text-3xl font-extrabold text-white mt-2">1.490.000đ <span class="text-xs font-normal text-gray-400">/ trọn gói</span></div>
+              <p class="text-xs text-gray-300 mt-1">Đồng hành 1-1 cùng hệ thống AI & Chủ tịch Nguyễn Minh.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-gray-200">
+                <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Toàn bộ đặc quyền Gói Tăng Trưởng</li>
+                <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> <strong>Chủ tịch Nguyễn Minh trực tiếp thẩm định</strong></li>
+                <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Bộ Cẩm Nang Brand Guidelines chuẩn doanh nghiệp</li>
+                <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Hỗ trợ chiến lược Ads & Tối ưu chuyển đổi 1-1</li>
+              </ul>
+            </div>
+            <button type="button" onclick="requestPlanUpgrade('Gói Độc Quyền Toàn Diện', 1490000)" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:opacity-95 text-gray-950 font-extrabold text-xs shadow-lg transition">
+              <i class="fa-solid fa-crown mr-1"></i> Gửi Yêu Cầu Gói Độc Quyền
+            </button>
+          </div>
+        </div>
+
+        <div class="glass rounded-3xl p-6">
+          <h3 class="font-display font-bold text-base text-white mb-3"><i class="fa-solid fa-receipt text-cyan-400 mr-2"></i>Lịch Sử Yêu Cầu Đăng Ký Gói Của Bạn</h3>
+          <div id="client-orders-list" class="space-y-2.5 text-xs">
+            <p class="text-gray-400">Bạn chưa gửi yêu cầu đăng ký gói nâng cấp nào.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 5: PHÒNG ĐIỀU HÀNH CHỦ SỞ HỮU / CEO ==================== -->
+      <section id="view-ceo" class="hidden space-y-6">
+        <div class="glass-gold rounded-3xl p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-extrabold mb-2">
+                <i class="fa-solid fa-crown"></i> QUYỀN LỰC TỐI CAO • CHỦ SỞ HỮU CÔNG TY NGUYỄN MINH
+              </div>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Phòng Điều Hành Trung Tâm CEO 24/7</h2>
+              <p class="text-xs sm:text-sm text-gray-300 mt-1">Chào mừng Chủ tịch Nguyễn Minh. Giám sát toàn diện nhân sự AI, phê duyệt yêu cầu đăng ký gói dịch vụ và can thiệp trực tiếp mọi hội thoại.</p>
+            </div>
+            <button onclick="openCeoSettingsModal()" class="px-4 py-2.5 rounded-xl bg-gray-950/90 hover:bg-gray-900 text-amber-400 border border-amber-500/40 text-xs font-bold transition flex items-center gap-2">
+              <i class="fa-solid fa-shield-halved"></i> Đổi Mật Khẩu CEO
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="p-4 rounded-2xl bg-gray-950/85 border border-amber-500/25">
+              <div class="text-[11px] text-gray-400">Nhân Sự AI Trực 24/7</div>
+              <div id="stat-active-agents" class="font-display text-2xl font-extrabold text-emerald-400 mt-1">5/5</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-gray-950/85 border border-amber-500/25">
+              <div class="text-[11px] text-gray-400">Phiên Khách Hàng</div>
+              <div id="stat-total-sessions" class="font-display text-2xl font-extrabold text-cyan-400 mt-1">2</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-gray-950/85 border border-amber-500/25">
+              <div class="text-[11px] text-gray-400">Yêu Cầu Chờ Duyệt</div>
+              <div id="stat-pending-orders" class="font-display text-2xl font-extrabold text-amber-400 mt-1">1</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-gray-950/85 border border-amber-500/25">
+              <div class="text-[11px] text-gray-400">Doanh Thu Đã Duyệt</div>
+              <div id="stat-approved-revenue" class="font-display text-2xl font-extrabold text-emerald-400 mt-1">1.490.000đ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 p-1.5 bg-gray-950/90 rounded-2xl border border-gray-800">
+          <button onclick="switchCeoTab('hr-monitor')" id="ceotab-hr-monitor" class="flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition bg-amber-500 text-gray-950 shadow">
+            <i class="fa-solid fa-users-gear mr-1.5"></i> Quản Lý Nhân Sự AI & Can Thiệp Trực Tiếp
+          </button>
+          <button onclick="switchCeoTab('orders')" id="ceotab-orders" class="flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition text-gray-400 hover:text-white flex items-center justify-center gap-2">
+            <i class="fa-solid fa-money-check-dollar text-emerald-400"></i> Duyệt Yêu Cầu Đăng Ký Gói
+            <span id="ceotab-orders-count" class="px-2 py-0.5 rounded-full bg-red-500 text-white text-[10px]">1</span>
+          </button>
+        </div>
+
+        <div id="ceo-panel-hr-monitor" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 glass rounded-3xl p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-800 pb-4">
+              <div>
+                <h3 class="font-display font-bold text-lg text-white"><i class="fa-solid fa-robot text-amber-400 mr-2"></i>Đội Ngũ Nhân Viên AI 24/7</h3>
+                <p class="text-xs text-gray-400">Bật/tắt ca làm việc, chỉnh chỉ số sáng tạo (ảnh hưởng trực tiếp câu trả lời AI) hoặc tuyển mới.</p>
+              </div>
+              <button onclick="openHireModal()" class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-gray-950 font-bold text-xs transition flex items-center gap-1.5">
+                <i class="fa-solid fa-user-plus"></i> Tuyển Nhân Viên AI
+              </button>
+            </div>
+            <div id="ceo-staff-list" class="space-y-3"></div>
+          </div>
+
+          <div class="lg:col-span-5 glass rounded-3xl p-6 space-y-4">
+            <div class="border-b border-gray-800 pb-3">
+              <h3 class="font-display font-bold text-lg text-white"><i class="fa-solid fa-eye text-cyan-400 mr-2"></i>Quan Sát & Can Thiệp Trực Tiếp</h3>
+              <p class="text-xs text-gray-400">Chỉ thị toàn công ty và can thiệp tức thì vào phiên làm việc của khách hàng.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-gray-950/90 border border-amber-500/35 space-y-2.5">
+              <label class="block text-xs font-bold text-amber-400">
+                <i class="fa-solid fa-bullhorn mr-1"></i> Chỉ Thị Điều Hành Toàn Công Ty (System Prompt):
+              </label>
+              <input type="text" id="ceo-global-rule-input" placeholder="VD: Luôn ưu tiên giải pháp tiết kiệm chi phí & tặng kèm chiến dịch TikTok..." class="w-full px-3.5 py-2 rounded-xl bg-gray-900 border border-gray-700 text-white text-xs focus:outline-none focus:border-amber-400">
+              <button onclick="applyGlobalCeoRule()" class="w-full py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-xs transition">
+                Ban Hành Mệnh Lệnh Cho Toàn Bộ AI
+              </button>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold text-gray-300">Luồng Tư Vấn Khách Hàng Đang Hoạt Động:</span>
+                <span class="text-[11px] text-emerald-400 animate-pulse">● Live Stream</span>
+              </div>
+              <div id="ceo-live-sessions" class="space-y-3 max-h-[380px] overflow-y-auto pr-1"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="ceo-panel-orders" class="hidden glass rounded-3xl p-6 space-y-4">
+          <div class="border-b border-gray-800 pb-4 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display font-bold text-lg text-white"><i class="fa-solid fa-file-invoice-dollar text-emerald-400 mr-2"></i>Quản Lý Đơn Hàng Sản Phẩm & Gói Dịch Vụ</h3>
+              <p class="text-xs text-gray-400">Mọi lượt mua sản phẩm hoặc đăng ký gói từ khách hàng đều đổ về đây để Admin xử lý.</p>
+            </div>
+            <button type="button" onclick="clearAdminOrderAlerts()" class="px-3 py-1.5 rounded-xl bg-gray-800 hover:bg-gray-700 text-xs font-semibold text-gray-300 transition">
+              Đánh dấu đã xem thông báo
+            </button>
+          </div>
+          <div id="ceo-order-alerts-box" class="space-y-2"></div>
+          <div id="ceo-orders-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Corporate Footer -->
+    <footer class="border-t border-gray-800/80 bg-gray-950/80 px-4 sm:px-6 py-4 mt-8">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+        <div class="flex items-center gap-2">
+          <span class="font-display font-bold text-white">CÔNG TY NGUYỄN MINH</span>
+          <span>•</span>
+          <span>Hệ Thống Xây Dựng Thương Hiệu & Marketing Tự Động 24/7</span>
+        </div>
+        <div>
+          Điều hành bởi <strong class="text-amber-400">Chủ Sở Hữu Nguyễn Minh</strong> • Chứng nhận Hệ thống AI Doanh nghiệp
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- MODAL 1: HIRE AI AGENT (CEO ONLY) -->
+  <div id="hire-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-3xl max-w-md w-full p-6 border border-emerald-500/30 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-lg text-white">Bổ Nhiệm Nhân Sự AI Mới</h3>
+        <button onclick="closeHireModal()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form onsubmit="handleHireAgent(event)" class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Tên Nhân Viên AI</label>
+          <input type="text" id="new-agent-name" required placeholder="VD: KIRA-06" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Chức Danh & Chuyên Môn</label>
+          <input type="text" id="new-agent-role" required placeholder="VD: Chuyên Gia Livestream & Chốt Đơn AI" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Chỉ Số Sáng Tạo (%)</label>
+          <input type="number" id="new-agent-creativity" value="90" min="50" max="100" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm">
+        </div>
+        <div class="pt-2 flex gap-2">
+          <button type="button" onclick="closeHireModal()" class="flex-1 py-2.5 rounded-xl bg-gray-800 text-gray-300 text-xs font-bold">Hủy</button>
+          <button type="submit" class="flex-1 py-2.5 rounded-xl bg-emerald-500 text-gray-950 text-xs font-extrabold">Kích Hoạt 24/7</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: CEO LIVE INTERVENTION -->
+  <div id="intervene-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-gold rounded-3xl max-w-lg w-full p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-lg text-amber-300"><i class="fa-solid fa-bolt mr-1.5"></i>CEO Can Thiệp Trực Tiếp Hội Thoại</h3>
+        <button onclick="closeInterveneModal()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="intervene-session-info" class="p-3 rounded-xl bg-gray-950/80 text-xs text-gray-300 border border-gray-800"></div>
+      <div>
+        <label class="block text-xs font-bold text-amber-400 mb-1.5">Thông Điệp Chỉ Đạo Trực Tiếp Từ Chủ Tịch Nguyễn Minh:</label>
+        <textarea id="intervene-message-input" rows="3" placeholder="Nhập lời khuyên trực tiếp hoặc điều chỉnh chiến lược cho khách hàng này (sẽ hiển thị ngay trên khung chat & hồ sơ khách)..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-amber-500/40 text-white text-sm focus:outline-none"></textarea>
+      </div>
+      <div class="flex gap-2">
+        <button type="button" onclick="closeInterveneModal()" class="flex-1 py-2.5 rounded-xl bg-gray-800 text-gray-300 text-xs font-bold">Đóng</button>
+        <button type="button" onclick="submitIntervention()" class="flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-gray-950 text-xs font-extrabold">Gửi Can Thiệp Trực Tiếp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: CEO CHANGE PASSWORD -->
+  <div id="ceo-settings-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-gold rounded-3xl max-w-md w-full p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-lg text-amber-300"><i class="fa-solid fa-key mr-1.5"></i>Đổi Mật Khẩu Chủ Sở Hữu (CEO)</h3>
+        <button onclick="closeCeoSettingsModal()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form onsubmit="handleChangeCeoPassword(event)" class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Mật Khẩu Hiện Tại</label>
+          <input type="password" id="current-ceo-pass" required placeholder="Nhập mật khẩu hiện tại..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-amber-500/40 text-white text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Mật Khẩu Mới</label>
+          <input type="password" id="new-ceo-pass" required minlength="4" placeholder="Nhập mật khẩu mới..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-amber-500/40 text-white text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Xác Nhận Mật Khẩu Mới</label>
+          <input type="password" id="confirm-ceo-pass" required minlength="4" placeholder="Nhập lại mật khẩu mới..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-amber-500/40 text-white text-sm">
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button type="button" onclick="closeCeoSettingsModal()" class="flex-1 py-2.5 rounded-xl bg-gray-800 text-gray-300 text-xs font-bold">Hủy</button>
+          <button type="submit" class="flex-1 py-2.5 rounded-xl bg-amber-500 text-gray-950 text-xs font-extrabold">Lưu Mật Khẩu Mới</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: AI API KEY & AMBIENT MUSIC CONFIG -->
+  <div id="api-config-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-3xl max-w-md w-full p-6 border border-cyan-500/30 space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-lg text-white"><i class="fa-solid fa-sliders text-cyan-400 mr-1.5"></i>Cấu Hình Gemini AI & Nhạc Nền</h3>
+        <button onclick="closeApiConfigModal()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block font-semibold text-gray-300 mb-1">Gemini API Key (Tùy chọn — lưu cục bộ trên trình duyệt)</label>
+          <input type="password" id="custom-gemini-key" placeholder="AIzaSy..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyan-400">
+          <p class="text-[11px] text-gray-400 mt-1">Nếu để trống, hệ thống sẽ tự động dùng chế độ mô phỏng thông minh offline.</p>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-gray-300 mb-1">Model Gemini AI (Tự động dự phòng khi gặp 404)</label>
+          <select id="custom-gemini-model" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyan-400">
+            <option value="gemini-3.8-flash">gemini-3.8-flash (Khuyên dùng)</option>
+            <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Nhanh & tiết kiệm)</option>
+            <option value="gemini-4-hydrogen">gemini-4-hydrogen (Gemini 4)</option>
+            <option value="gemini-2.5-flash">gemini-2.5-flash (Tương thích cũ)</option>
+          </select>
+        </div>
+
+        <div id="gemini-api-status-box" class="p-2.5 rounded-xl bg-gray-950/90 border border-gray-800 text-[11px] text-gray-300">
+          Trạng thái Gemini API: Chưa kiểm tra.
+        </div>
+
+        <div>
+          <label class="block font-semibold text-gray-300 mb-1">Backend API URL (Đồng bộ đơn hàng đa thiết bị về Admin)</label>
+          <input type="text" id="custom-backend-url" placeholder="https://your-backend.onrender.com" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-emerald-400">
+          <p class="text-[11px] text-gray-400 mt-1">Có thể để trống để chạy đồng bộ cục bộ, hoặc điền URL server Node.js/PostgreSQL để nhận đơn từ mọi thiết bị.</p>
+        </div>
+        <div>
+          <label class="block font-semibold text-gray-300 mb-1">Admin API Key (Tùy chọn — bảo vệ endpoint GET/PATCH đơn hàng)</label>
+          <input type="password" id="custom-admin-key" placeholder="Nhập X-Admin-Key nếu server có bật xác thực" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-400">
+        </div>
+        <div class="p-3 rounded-2xl bg-gray-900/90 border border-gray-800 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="font-bold text-white">Nhạc Nền Ambient Focus (Web Audio)</div>
+              <div class="text-[11px] text-gray-400">Âm thanh nhẹ nhàng hỗ trợ lên ý tưởng & thiết kế</div>
+            </div>
+            <button type="button" onclick="toggleAmbientMusic()" id="modal-music-btn" class="px-3 py-1.5 rounded-xl bg-gray-800 hover:bg-emerald-600 text-white font-bold transition">
+              Bật Nhạc
+            </button>
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <span class="text-[11px] text-gray-400">Âm lượng:</span>
+            <input type="range" id="ambient-volume-slider" min="0" max="100" value="35" oninput="updateAmbientVolume(this.value)" class="flex-1 accent-emerald-400 cursor-pointer">
+            <span id="ambient-volume-label" class="text-[11px] font-mono text-emerald-400 w-9 text-right">35%</span>
+          </div>
+        </div>
+        <div class="p-3 rounded-2xl bg-red-500/10 border border-red-500/25 flex items-center justify-between">
+          <div>
+            <div class="font-bold text-red-300">Khôi Phục Dữ Liệu Gốc</div>
+            <div class="text-[11px] text-gray-400">Xóa dữ liệu đã lưu cục bộ & đặt lại mặc định</div>
+          </div>
+          <button type="button" onclick="resetDemoData()" class="px-3 py-1.5 rounded-xl bg-red-500/20 hover:bg-red-500 text-red-200 hover:text-white font-bold transition">
+            Reset
+          </button>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <button type="button" id="btn-test-gemini-api" onclick="testGeminiConnection()" class="px-3.5 py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 font-bold text-xs transition">
+          <i class="fa-solid fa-plug-circle-check mr-1"></i> Test API
+        </button>
+        <button type="button" onclick="closeApiConfigModal()" class="flex-1 py-2.5 rounded-xl bg-gray-800 text-gray-300 font-bold text-xs">Đóng</button>
+        <button type="button" onclick="saveApiConfig()" class="flex-1 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-gray-950 font-extrabold text-xs">Lưu Cấu Hình</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    const STORAGE_KEY = 'nguyen_minh_brand_ai_v3';
+    const GEMINI_FALLBACK_MODELS = [
+      'gemini-3.8-flash',
+      'gemini-3.5-flash-lite',
+      'gemini-4-hydrogen',
+      'gemini-2.5-flash'
+    ];
+
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/`/g, '&#96;');
+    }
+
+    const defaultState = {
+      ceoPassword: 'boss2026',
+      ceoGlobalRule: '',
+      registeredClients: [
+        {
+          username: 'khachhang@nguyenminh.vn',
+          passwordHash: btoa(unescape(encodeURIComponent('123456'))),
+          name: 'Khách Hàng Demo'
+        }
+      ],
+      agents: [
+        { id: 'ag-1', name: 'ATLAS-01', role: 'Giám Đốc Chiến Lược Thương Hiệu', status: 'online', task: 'Định vị thương hiệu & USP lõi', creativity: 94 },
+        { id: 'ag-2', name: 'NOVA-02', role: 'Chuyên Gia Tư Vấn Ngành Hàng', status: 'online', task: 'Phân tích thị trường ngách 24/7', creativity: 88 },
+        { id: 'ag-3', name: 'IRIS-03', role: 'Giám Đốc Sáng Tạo & Thiết Kế Logo', status: 'online', task: 'Phác thảo nhận diện & Brand Book', creativity: 98 },
+        { id: 'ag-4', name: 'PULSE-04', role: 'Chuyên Gia Marketing & Content Tự Động', status: 'online', task: 'Sản xuất chiến dịch đa kênh', creativity: 92 },
+        { id: 'ag-5', name: 'APEX-05', role: 'Chuyên Viên Phân Tích Tối Ưu Ngân Sách', status: 'online', task: 'Tối ưu chi phí & chuyển đổi', creativity: 86 }
+      ],
+      sessions: [
+        {
+          id: 'ses-101',
+          clientName: 'Trần Hoàng Nam',
+          brandName: 'Kafe Đất Đỏ',
+          niche: 'F&B — Cà phê đặc sản',
+          handledBy: 'ATLAS-01 & NOVA-02',
+          status: 'Đang tư vấn chiến lược',
+          summary: 'Đề xuất định vị Cà phê đặc sản Tây Nguyên pha máy nhanh cho dân văn phòng.',
+          ceoNote: ''
+        },
+        {
+          id: 'ses-102',
+          clientName: 'Lê Thảo Vy',
+          brandName: 'VELORA Silk',
+          niche: 'Thời trang thiết kế cao cấp',
+          handledBy: 'IRIS-03',
+          status: 'Đang thiết kế Logo Luxury',
+          summary: 'Tạo bộ nhận diện tối giản tông vàng champagne kết hợp biểu tượng chữ lồng.',
+          ceoNote: ''
+        }
+      ],
+      orders: [
+        {
+          id: 'ORD-8821',
+          clientName: 'Trần Hoàng Nam',
+          clientUsername: 'nam.tran@gmail.com',
+          planName: 'Gói Độc Quyền Toàn Diện',
+          amount: 1490000,
+          status: 'approved',
+          createdAt: 'Hôm nay, 09:15'
+        },
+        {
+          id: 'ORD-9045',
+          clientName: 'Lê Thảo Vy',
+          clientUsername: 'thaovy.fashion@gmail.com',
+          planName: 'Gói Tăng Trưởng',
+          amount: 499000,
+          status: 'pending',
+          createdAt: 'Vừa xong'
+        }
+      ],
+      customGeminiKey: '',
+      customGeminiModel: 'gemini-3.8-flash',
+      backendUrl: '',
+      adminApiKey: '',
+      marketingHistory: [],
+      products: [
+        {
+          id: 'PRD-01',
+          name: 'Bộ Nhận Diện Logo Vector + Brand Guide',
+          category: 'Thiết kế thương hiệu',
+          price: 390000,
+          desc: 'Trọn bộ file SVG/HTML Brand Book, bảng màu chuẩn và 3 biến thể logo tối ưu cho in ấn & mạng xã hội.'
+        },
+        {
+          id: 'PRD-02',
+          name: 'Gói 30 Bài Content & Kịch Bản Video Viral',
+          category: 'Marketing tự động',
+          price: 650000,
+          desc: 'Biên soạn sẵn 30 bài đăng ra mắt, kịch bản TikTok/Reels hook 3s và lịch phủ sóng đa kênh.'
+        },
+        {
+          id: 'PRD-03',
+          name: 'Combo Chiến Lược Thương Hiệu + Tư Vấn CEO',
+          category: 'Trọn gói cao cấp',
+          price: 1290000,
+          desc: 'Phân tích chuyên sâu ngành hàng, lộ trình 90 ngày và ưu tiên thẩm định trực tiếp từ Admin/CEO.'
+        }
+      ],
+      adminOrderAlerts: [],
+      chatHistory: [
+        {
+          sender: 'ai',
+          agentName: 'ATLAS-01 (Giám Đốc Chiến Lược)',
+          text: 'Xin chào! Tôi là ATLAS-01 thuộc Công ty Nguyễn Minh. Tôi đang trực tuyến 24/7 để hỗ trợ bạn định vị thương hiệu, đặt tên gọi, tìm điểm khác biệt (USP) và lập lộ trình phát triển tối ưu. Bạn đang dự định kinh doanh trong lĩnh vực nào?'
+        }
+      ]
+    };
+
+    let state = {
+      ...loadPersistedState(),
+      currentUser: null,
+      authRoleTab: 'client',
+      isRegisterMode: false,
+      activeInterveneId: null,
+      logoPrimary: '#10B981',
+      logoSecondary: '#06B6D4',
+      logoBg: '#090D16',
+      lastStrategyData: null
+    };
+
+    function loadPersistedState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return { ...defaultState, ...parsed };
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(defaultState));
+    }
+
+    function saveState() {
+      try {
+        const toSave = {
+          ceoPassword: state.ceoPassword,
+          ceoGlobalRule: state.ceoGlobalRule,
+          registeredClients: state.registeredClients || [],
+          customGeminiKey: state.customGeminiKey || '',
+          customGeminiModel: state.customGeminiModel || 'gemini-3.8-flash',
+          backendUrl: state.backendUrl || '',
+          adminApiKey: state.adminApiKey || '',
+          marketingHistory: state.marketingHistory || [],
+          agents: state.agents,
+          sessions: state.sessions,
+          products: state.products,
+          adminOrderAlerts: state.adminOrderAlerts || [],
+          orders: state.orders,
+          chatHistory: state.chatHistory
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      } catch (e) {}
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const colors = {
+        success: 'border-emerald-500/50 bg-gray-900/95 text-emerald-300',
+        error: 'border-red-500/50 bg-gray-900/95 text-red-300',
+        ceo: 'border-amber-500/60 bg-gray-900/95 text-amber-300',
+        info: 'border-cyan-500/50 bg-gray-900/95 text-cyan-300'
+      };
+      const icons = {
+        success: 'fa-circle-check text-emerald-400',
+        error: 'fa-circle-exclamation text-red-400',
+        ceo: 'fa-crown text-amber-400',
+        info: 'fa-bolt text-cyan-400'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto glass border ${colors[type]} px-4 py-3 rounded-2xl shadow-2xl flex items-start gap-3 text-xs font-medium transition-all duration-300`;
+      el.innerHTML = `<i class="fa-solid ${icons[type]} mt-0.5 text-sm"></i><div class="flex-1 leading-relaxed">${escapeHtml(message)}</div>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateX(20px)';
+        setTimeout(() => el.remove(), 300);
+      }, 4200);
+    }
+
+    function switchAuthRole(role) {
+      state.authRoleTab = role;
+      const clientTab = document.getElementById('tab-role-client');
+      const ownerTab = document.getElementById('tab-role-owner');
+      const clientBox = document.getElementById('client-auth-box');
+      const ownerBox = document.getElementById('owner-auth-box');
+
+      if (role === 'client') {
+        clientTab.className = 'py-2.5 px-3 rounded-xl text-sm font-semibold transition-all bg-emerald-600 text-white shadow-lg';
+        ownerTab.className = 'py-2.5 px-3 rounded-xl text-sm font-semibold transition-all text-gray-400 hover:text-white';
+        clientBox.classList.remove('hidden');
+        ownerBox.classList.add('hidden');
+      } else {
+        ownerTab.className = 'py-2.5 px-3 rounded-xl text-sm font-bold transition-all bg-amber-500 text-gray-950 shadow-lg';
+        clientTab.className = 'py-2.5 px-3 rounded-xl text-sm font-semibold transition-all text-gray-400 hover:text-white';
+        ownerBox.classList.remove('hidden');
+        clientBox.classList.add('hidden');
+      }
+    }
+
+    function toggleClientMode() {
+      state.isRegisterMode = !state.isRegisterMode;
+      const nameField = document.getElementById('client-name-field');
+      const title = document.getElementById('client-auth-title');
+      const toggleBtn = document.getElementById('client-mode-toggle');
+      const submitBtn = document.getElementById('client-submit-btn');
+
+      if (state.isRegisterMode) {
+        nameField.classList.remove('hidden');
+        title.textContent = 'Đăng Ký Tài Khoản Khách Hàng';
+        toggleBtn.textContent = 'Đã có tài khoản? Đăng nhập';
+        submitBtn.innerHTML = 'Tạo Tài Khoản & Bắt Đầu <i class="fa-solid fa-arrow-right ml-1.5"></i>';
+      } else {
+        nameField.classList.add('hidden');
+        title.textContent = 'Đăng Nhập Khách Hàng';
+        toggleBtn.textContent = 'Chưa có tài khoản? Đăng ký ngay';
+        submitBtn.innerHTML = 'Vào Không Gian Xây Dựng Thương Hiệu <i class="fa-solid fa-arrow-right ml-1.5"></i>';
+      }
+    }
+
+    function quickFillClient() {
+      document.getElementById('client-username').value = 'khachhang@nguyenminh.vn';
+      document.getElementById('client-password').value = '123456';
+      showToast('Đã điền tài khoản Khách Hàng Demo!', 'info');
+    }
+
+    function quickFillOwner() {
+      document.getElementById('owner-username').value = 'ceo_admin';
+      document.getElementById('owner-password').value = state.ceoPassword;
+      showToast('Đã điền tài khoản Chủ Sở Hữu Nguyễn Minh (CEO)!', 'ceo');
+    }
+
+    function encodePass(p) {
+      return btoa(unescape(encodeURIComponent(p)));
+    }
+
+    function handleClientAuth(e) {
+      e.preventDefault();
+      const user = document.getElementById('client-username').value.trim().toLowerCase();
+      const pass = document.getElementById('client-password').value;
+      const fullNameInput = document.getElementById('client-fullname').value.trim();
+
+      if (!Array.isArray(state.registeredClients)) state.registeredClients = [];
+
+      if (state.isRegisterMode) {
+        const exists = state.registeredClients.some(c => c.username.toLowerCase() === user);
+        if (exists) {
+          showToast('Tài khoản này đã tồn tại! Vui lòng chuyển sang Đăng nhập.', 'error');
+          return;
+        }
+        const displayName = fullNameInput || user.split('@')[0] || 'Khách Hàng';
+        state.registeredClients.push({
+          username: user,
+          passwordHash: encodePass(pass),
+          name: displayName
+        });
+        saveState();
+        enterWorkspace({ name: displayName, username: user, role: 'client' });
+        showToast(`Đăng ký thành công! Chào mừng ${displayName} đến với Công ty Nguyễn Minh.`, 'success');
+        return;
+      }
+
+      const found = state.registeredClients.find(c => c.username.toLowerCase() === user);
+      if (found) {
+        if (found.passwordHash !== encodePass(pass)) {
+          showToast('Mật khẩu khách hàng không chính xác!', 'error');
+          return;
+        }
+        const finalName = fullNameInput || found.name;
+        found.name = finalName;
+        saveState();
+        enterWorkspace({ name: finalName, username: found.username, role: 'client' });
+        showToast(`Chào mừng ${finalName} quay trở lại Công ty Nguyễn Minh!`, 'success');
+      } else {
+        const displayName = fullNameInput || user.split('@')[0] || 'Khách Hàng';
+        state.registeredClients.push({
+          username: user,
+          passwordHash: encodePass(pass),
+          name: displayName
+        });
+        saveState();
+        enterWorkspace({ name: displayName, username: user, role: 'client' });
+        showToast(`Đã khởi tạo phiên khách hàng cho ${displayName}!`, 'success');
+      }
+    }
+
+    function handleOwnerAuth(e) {
+      e.preventDefault();
+      const user = document.getElementById('owner-username').value.trim();
+      const pass = document.getElementById('owner-password').value.trim();
+
+      if (user === 'ceo_admin' && pass === state.ceoPassword) {
+        enterWorkspace({ name: 'Nguyễn Minh (Chủ Sở Hữu / CEO)', username: user, role: 'owner' });
+        showToast('Xác thực quyền Chủ Sở Hữu Nguyễn Minh thành công!', 'ceo');
+      } else {
+        showToast('Sai tài khoản hoặc mật khẩu CEO! Vui lòng kiểm tra lại.', 'error');
+      }
+    }
+
+    function enterWorkspace(userObj) {
+      state.currentUser = userObj;
+      document.getElementById('auth-gate').classList.add('hidden');
+      document.getElementById('main-app').classList.remove('hidden');
+
+      document.getElementById('header-user-name').textContent = userObj.name;
+      const planEl = document.getElementById('header-user-plan');
+      const ceoNavBtn = document.getElementById('ceo-nav-btn');
+
+      if (userObj.role === 'owner') {
+        planEl.innerHTML = '<i class="fa-solid fa-crown text-amber-400 mr-1"></i> Chủ Sở Hữu CEO';
+        planEl.className = 'px-2 py-0.5 rounded-md bg-amber-500/20 text-[10px] font-bold text-amber-300';
+        ceoNavBtn.classList.remove('hidden');
+        switchMainView('ceo');
+      } else {
+        const approvedOrder = state.orders.find(o => o.clientUsername === userObj.username && o.status === 'approved');
+        planEl.textContent = approvedOrder ? approvedOrder.planName : 'Gói Khởi Nghiệp';
+        planEl.className = approvedOrder
+          ? 'px-2 py-0.5 rounded-md bg-emerald-500/20 text-[10px] font-bold text-emerald-300'
+          : 'px-2 py-0.5 rounded-md bg-gray-800 text-[10px] font-bold text-cyan-400';
+        ceoNavBtn.classList.add('hidden');
+        switchMainView('strategy');
+      }
+
+      if (state.ceoGlobalRule) {
+        document.getElementById('ceo-directive-banner').classList.remove('hidden');
+        document.getElementById('ceo-global-rule-input').value = state.ceoGlobalRule;
+      }
+
+      renderLiveStaffStrip();
+      populateChatExperts();
+      renderChatMessages();
+      renderLiveLogos();
+      renderStoreProducts();
+      renderClientOrders();
+      renderCeoDashboard();
+    }
+
+    function logout() {
+      state.currentUser = null;
+      document.getElementById('main-app').classList.add('hidden');
+      document.getElementById('auth-gate').classList.remove('hidden');
+      showToast('Đã đăng xuất khỏi hệ thống.', 'info');
+    }
+
+    function switchMainView(viewName) {
+      if (viewName === 'ceo') {
+        if (!state.currentUser || state.currentUser.role !== 'owner') {
+          showToast('Bạn không có quyền truy cập Phòng Điều Hành CEO!', 'error');
+          return;
+        }
+      }
+
+      ['strategy', 'logo', 'marketing', 'products', 'pricing', 'ceo'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.add('hidden');
+      });
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        const isCeo = btn.dataset.view === 'ceo';
+        if (btn.dataset.view === viewName) {
+          btn.className = isCeo
+            ? 'nav-tab px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 whitespace-nowrap bg-amber-500 text-gray-950 shadow-lg'
+            : 'nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap bg-emerald-600 text-white shadow-lg';
+        } else {
+          btn.className = isCeo
+            ? 'nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 whitespace-nowrap text-amber-400 hover:bg-amber-500/10 border border-amber-500/30'
+            : 'nav-tab px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap text-gray-400 hover:text-white';
+        }
+      });
+    }
+
+    function switchStrategySubtab(tab) {
+      const planPanel = document.getElementById('strategy-panel-plan');
+      const chatPanel = document.getElementById('strategy-panel-chat');
+      const btnPlan = document.getElementById('subtab-plan');
+      const btnChat = document.getElementById('subtab-chat');
+
+      if (tab === 'plan') {
+        planPanel.classList.remove('hidden');
+        chatPanel.classList.add('hidden');
+        btnPlan.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition bg-emerald-600 text-white shadow';
+        btnChat.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition text-gray-400 hover:text-white flex items-center justify-center gap-1.5';
+      } else {
+        chatPanel.classList.remove('hidden');
+        planPanel.classList.add('hidden');
+        btnChat.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition bg-cyan-600 text-white shadow flex items-center justify-center gap-1.5';
+        btnPlan.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs font-bold transition text-gray-400 hover:text-white';
+        renderChatMessages();
+      }
+    }
+
+    function renderLiveStaffStrip() {
+      const strip = document.getElementById('live-staff-strip');
+      strip.innerHTML = state.agents.map(ag => `
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-gray-900 border border-gray-800">
+          <span class="w-1.5 h-1.5 rounded-full ${ag.status === 'online' ? 'bg-emerald-400' : 'bg-gray-500'}"></span>
+          <span class="font-bold text-white">${escapeHtml(ag.name)}</span>
+          <span class="text-gray-400">(${ag.status === 'online' ? 'Trực 24/7' : 'Tạm nghỉ'})</span>
+        </div>
+      `).join('');
+
+      const activeCount = state.agents.filter(a => a.status === 'online').length;
+      const statEl = document.getElementById('stat-active-agents');
+      if (statEl) statEl.textContent = `${activeCount}/${state.agents.length}`;
+    }
+
+    // --- GEMINI API HELPER (FIXED 404 + AUTO FALLBACK MODEL + CLEAR ERROR STATUS) ---
+    function getOrderedGeminiModels() {
+      const chosen = (state.customGeminiModel || 'gemini-3.8-flash').trim().replace(/^models\//, '');
+      return [chosen, ...GEMINI_FALLBACK_MODELS.filter(m => m !== chosen)];
+    }
+
+    function setGeminiStatusText(msg, isError = false) {
+      const box = document.getElementById('gemini-api-status-box');
+      if (!box) return;
+      box.className = `p-2.5 rounded-xl bg-gray-950/90 border text-[11px] ${
+        isError ? 'border-red-500/50 text-red-300' : 'border-emerald-500/40 text-emerald-300'
+      }`;
+      box.textContent = msg;
+    }
+
+    async function callGeminiAPI(promptText, systemPrompt = '', creativityPercent = 90) {
+      const apiKey = (state.customGeminiKey || '').trim();
+      if (!apiKey) return null;
+
+      const finalSystem = state.ceoGlobalRule
+        ? `${systemPrompt}\n\n[MỆNH LỆNH BẮT BUỘC TỪ CHỦ SỞ HỮU CÔNG TY NGUYỄN MINH]: ${state.ceoGlobalRule}`
+        : systemPrompt;
+
+      const temp = Math.max(0.2, Math.min(1.0, (creativityPercent || 90) / 100));
+      const payload = {
+        contents: [{ parts: [{ text: promptText }] }],
+        generationConfig: { temperature: temp },
+        ...(finalSystem ? { systemInstruction: { parts: [{ text: finalSystem }] } } : {})
+      };
+
+      const modelsToTry = getOrderedGeminiModels();
+      let lastError = '';
+
+      for (const modelName of modelsToTry) {
+        const cleanModel = modelName.replace(/^models\//, '');
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+        try {
+          const response = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+
+          const data = await response.json().catch(() => ({}));
+          if (!response.ok) {
+            const apiMsg = data?.error?.message || `HTTP ${response.status}`;
+            lastError = `[${cleanModel}] HTTP ${response.status}: ${apiMsg}`;
+            if (response.status === 404) {
+              continue;
+            }
+            throw new Error(lastError);
+          }
+
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (text) {
+            if (cleanModel !== state.customGeminiModel) {
+              state.customGeminiModel = cleanModel;
+              saveState();
+            }
+            setGeminiStatusText(`Gemini API kết nối thành công (model: ${cleanModel}).`, false);
+            return text;
+          }
+        } catch (err) {
+          lastError = err.message || 'Lỗi kết nối Gemini API';
+        }
+      }
+
+      if (lastError) {
+        setGeminiStatusText(`Gemini API: ${lastError}`, true);
+        showToast(`Gemini API: ${lastError}`, 'error');
+      }
+      return null;
+    }
+
+    async function testGeminiConnection() {
+      const inp = document.getElementById('custom-gemini-key');
+      const modSel = document.getElementById('custom-gemini-model');
+      const key = inp ? inp.value.trim() : (state.customGeminiKey || '').trim();
+      const model = modSel ? modSel.value : (state.customGeminiModel || 'gemini-3.8-flash');
+
+      if (!key) {
+        setGeminiStatusText('Vui lòng nhập Gemini API Key trước khi test.', true);
+        showToast('Chưa nhập Gemini API Key!', 'error');
+        return;
+      }
+
+      state.customGeminiKey = key;
+      state.customGeminiModel = model;
+      saveState();
+      setGeminiStatusText(`Đang kiểm tra kết nối với ${model}...`, false);
+
+      const reply = await callGeminiAPI('Trả lời đúng 1 từ: OK', 'Bạn là trợ lý kiểm tra kết nối.', 20);
+      if (reply) {
+        showToast(`Kết nối Gemini API thành công (${state.customGeminiModel})!`, 'success');
+      }
+    }
+
+    function handleNicheChange() {
+      const val = document.getElementById('brand-niche-select').value;
+      const customInput = document.getElementById('brand-niche-custom');
+      if (val === 'custom') {
+        customInput.classList.remove('hidden');
+        customInput.required = true;
+      } else {
+        customInput.classList.add('hidden');
+        customInput.required = false;
+      }
+    }
+
+    async function generateBrandStrategy(e) {
+      e.preventDefault();
+      switchStrategySubtab('plan');
+
+      const rawName = document.getElementById('brand-name-input').value.trim();
+      const nicheSelect = document.getElementById('brand-niche-select').value;
+      const niche = nicheSelect === 'custom'
+        ? document.getElementById('brand-niche-custom').value.trim()
+        : nicheSelect;
+      const audience = document.getElementById('brand-audience-input').value.trim();
+      const vibe = document.getElementById('brand-vibe-select').value;
+      const budget = document.getElementById('brand-budget-select').value;
+
+      const btn = document.getElementById('btn-run-strategy');
+      const workingBox = document.getElementById('ai-working-box');
+      const workingStep = document.getElementById('ai-working-step');
+      const workingBar = document.getElementById('ai-working-bar');
+      const emptyState = document.getElementById('strategy-empty-state');
+      const resultBox = document.getElementById('strategy-result-box');
+
+      btn.disabled = true;
+      emptyState.classList.add('hidden');
+      resultBox.classList.add('hidden');
+      workingBox.classList.remove('hidden');
+
+      const steps = [
+        { p: '35%', t: 'NOVA-02 đang phân tích dung lượng thị trường ' + niche + '...' },
+        { p: '70%', t: 'ATLAS-01 đang thiết lập định vị & Slogan khác biệt hóa...' },
+        { p: '92%', t: 'APEX-05 đang tối ưu phân bổ ngân sách ' + budget + '...' }
+      ];
+      let stepIdx = 0;
+      const stepTimer = setInterval(() => {
+        if (stepIdx < steps.length) {
+          workingBar.style.width = steps[stepIdx].p;
+          workingStep.textContent = steps[stepIdx].t;
+          stepIdx++;
+        }
+      }, 850);
+
+      const sysPrompt = `Bạn là Đội Ngũ Chuyên Gia Xây Dựng Thương Hiệu Hàng Đầu Việt Nam thuộc Công ty Nguyễn Minh. Trả lời bằng tiếng Việt thực chiến, sắc bén, trình bày rõ ràng theo 4 mục đánh số.`;
+      const userPrompt = `Lập phương án xây dựng thương hiệu tối ưu cho:
+- Tên thương hiệu dự kiến: ${rawName || 'Đề xuất 1 tên thật hay & ý nghĩa'}
+- Lĩnh vực kinh doanh: ${niche}
+- Khách hàng mục tiêu & điểm khác biệt: ${audience}
+- Phong cách: ${vibe}
+- Ngân sách: ${budget}
+
+Trình bày 4 mục súc tích:
+1. TÊN THƯƠNG HIỆU & SLOGAN ĐỊNH VỊ
+2. LỢI THẾ CẠNH TRANH ĐỘC BẢN (USP) TRONG NGÀNH ${niche.toUpperCase()}
+3. PHƯƠNG ÁN TỐI ƯU NGÂN SÁCH (${budget})
+4. LỘ TRÌNH HÀNH ĐỘNG 30 - 60 - 90 NGÀY`;
+
+      const atlasAgent = state.agents.find(a => a.id === 'ag-1');
+      const aiResponse = await callGeminiAPI(userPrompt, sysPrompt, atlasAgent ? atlasAgent.creativity : 90);
+      clearInterval(stepTimer);
+      workingBar.style.width = '100%';
+
+      setTimeout(() => {
+        workingBox.classList.add('hidden');
+        btn.disabled = false;
+        resultBox.classList.remove('hidden');
+
+        const finalBrandName = rawName || `${niche.split(' ')[0]} PRIME`;
+        const slogan = `Chuẩn mực mới trong lĩnh vực ${niche.toLowerCase()}`;
+        let formattedHtml = '';
+
+        if (aiResponse) {
+          formattedHtml = aiResponse
+            .replace(/\*\*(.*?)\*\*/g, '<strong class="text-emerald-400">$1</strong>')
+            .split('\n')
+            .filter(line => line.trim() !== '')
+            .map(line => `<p class="mb-2">${line}</p>`)
+            .join('');
+        } else {
+          formattedHtml = `
+            <div class="p-4 rounded-2xl bg-gray-900/90 border border-gray-800">
+              <h4 class="font-bold text-emerald-400 mb-1">1. Định Vị Lõi & Lợi Thế Cạnh Tranh (USP)</h4>
+              <p>Tập trung chinh phục tệp khách hàng <strong>${escapeHtml(audience)}</strong> với phong cách <strong>${escapeHtml(vibe)}</strong>. Tạo sự khác biệt ngay từ trải nghiệm dịch vụ và hình ảnh nhận diện đồng bộ.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-gray-900/90 border border-gray-800">
+              <h4 class="font-bold text-cyan-400 mb-1">2. Phương Án Tối Ưu Hóa Ngân Sách (${escapeHtml(budget)})</h4>
+              <p>40% đầu tư Bộ nhận diện & Chất lượng sản phẩm cốt lõi; 40% sản xuất Video ngắn TikTok/Reels đánh trúng nhu cầu thực; 20% chạy quảng cáo bám đuổi tệp khách hàng tiềm năng.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-gray-900/90 border border-gray-800">
+              <h4 class="font-bold text-amber-400 mb-1">3. Lộ Trình Triển Khai 90 Ngày</h4>
+              <p><strong>Ngày 1-30:</strong> Hoàn thiện Logo, Brand Book & ra mắt kênh số.<br/>
+              <strong>Ngày 31-60:</strong> Thu hút 100 khách hàng đầu tiên & tối ưu phản hồi.<br/>
+              <strong>Ngày 61-90:</strong> Nhân rộng chiến dịch thắng lợi & xây dựng tệp khách trung thành.</p>
+            </div>
+          `;
+        }
+
+        document.getElementById('res-brand-title').textContent = finalBrandName;
+        document.getElementById('res-brand-slogan').textContent = `"${slogan}"`;
+        document.getElementById('res-strategy-content').innerHTML = formattedHtml;
+
+        const palettes = [
+          { hex: '#10B981', name: 'Màu Chủ Đạo (Tin Cậy)' },
+          { hex: '#06B6D4', name: 'Màu Nhấn (Sáng Tạo)' },
+          { hex: '#0F172A', name: 'Màu Nền (Chiều Sâu)' }
+        ];
+        document.getElementById('res-color-palette').innerHTML = palettes.map(c => `
+          <div class="p-2.5 rounded-2xl bg-gray-900 border border-gray-800 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl shrink-0 border border-white/20" style="background:${c.hex}"></div>
+            <div class="overflow-hidden">
+              <div class="text-xs font-bold text-white truncate">${c.hex}</div>
+              <div class="text-[10px] text-gray-400 truncate">${c.name}</div>
+            </div>
+          </div>
+        `).join('');
+
+        state.lastStrategyData = { brandName: finalBrandName, niche, audience, vibe, slogan, budget, rawText: aiResponse || 'Chiến lược tối ưu hóa toàn diện theo ngành ' + niche };
+        const newSession = {
+          id: 'ses-' + Math.floor(100 + Math.random() * 900),
+          clientName: state.currentUser ? state.currentUser.name : 'Khách Hàng Mới',
+          brandName: finalBrandName,
+          niche: niche,
+          handledBy: 'ATLAS-01 & NOVA-02',
+          status: 'Vừa lập chiến lược AI',
+          summary: `Khách mục tiêu: ${audience.slice(0, 65)}... | Ngân sách: ${budget}`,
+          ceoNote: state.ceoGlobalRule || ''
+        };
+        state.sessions.unshift(newSession);
+        saveState();
+        renderCeoDashboard();
+
+        if (state.ceoGlobalRule) {
+          document.getElementById('res-ceo-note').classList.remove('hidden');
+          document.getElementById('res-ceo-note-text').textContent = state.ceoGlobalRule;
+        }
+
+        showToast('Đội ngũ AI Công ty Nguyễn Minh đã hoàn tất bản chiến lược!', 'success');
+      }, 1800);
+    }
+
+    function populateChatExperts() {
+      const sel = document.getElementById('chat-expert-select');
+      if (!sel) return;
+      const onlineAgents = state.agents.filter(a => a.status === 'online');
+      const list = onlineAgents.length > 0 ? onlineAgents : state.agents;
+      sel.innerHTML = list.map(ag => `<option value="${ag.id}">${ag.name} — ${ag.role} (Sáng tạo ${ag.creativity}%)</option>`).join('');
+    }
+
+    function onChangeChatExpert() {
+      const sel = document.getElementById('chat-expert-select');
+      const ag = state.agents.find(a => a.id === sel.value);
+      if (ag) {
+        state.chatHistory.push({
+          sender: 'ai',
+          agentName: `${ag.name} (${ag.role})`,
+          text: `Xin chào! Tôi là ${ag.name}, phụ trách chuyên môn "${ag.role}". Tôi đã nắm bắt bối cảnh dự án của bạn. Bạn cần tôi tư vấn chi tiết phần nào?`
+        });
+        saveState();
+        renderChatMessages();
+      }
+    }
+
+    function renderChatMessages() {
+      const box = document.getElementById('expert-chat-messages');
+      if (!box) return;
+      box.innerHTML = state.chatHistory.map(msg => {
+        const safeText = escapeHtml(msg.text);
+        if (msg.sender === 'user') {
+          return `
+            <div class="flex justify-end">
+              <div class="max-w-[82%] px-4 py-2.5 rounded-2xl rounded-br-sm bg-emerald-600 text-white text-xs sm:text-sm leading-relaxed shadow whitespace-pre-line">${safeText}</div>
+            </div>
+          `;
+        } else if (msg.sender === 'ceo') {
+          return `
+            <div class="flex justify-start">
+              <div class="max-w-[88%] px-4 py-3 rounded-2xl rounded-bl-sm bg-amber-500/20 border border-amber-500/50 text-amber-200 text-xs sm:text-sm leading-relaxed shadow">
+                <div class="font-extrabold text-amber-400 text-[11px] mb-1"><i class="fa-solid fa-crown mr-1"></i>CHỦ SỞ HỮU / CEO NGUYỄN MINH CAN THIỆP TRỰC TIẾP:</div>
+                <div class="whitespace-pre-line">${safeText}</div>
+              </div>
+            </div>
+          `;
+        } else {
+          const formattedAi = safeText.replace(/\*\*(.*?)\*\*/g, '<strong class="text-white">$1</strong>');
+          return `
+            <div class="flex justify-start">
+              <div class="max-w-[85%] px-4 py-3 rounded-2xl rounded-bl-sm bg-gray-900 border border-gray-800 text-gray-200 text-xs sm:text-sm leading-relaxed">
+                <div class="font-bold text-cyan-400 text-[11px] mb-1"><i class="fa-solid fa-robot mr-1"></i>${escapeHtml(msg.agentName)}</div>
+                <div class="whitespace-pre-line">${formattedAi}</div>
+              </div>
+            </div>
+          `;
+        }
+      }).join('');
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function sendQuickChat(text) {
+      document.getElementById('expert-chat-input').value = text;
+      handleExpertChatSubmit(new Event('submit'));
+    }
+
+    async function handleExpertChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('expert-chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const sel = document.getElementById('chat-expert-select');
+      const ag = state.agents.find(a => a.id === sel.value) || state.agents[0];
+
+      state.chatHistory.push({ sender: 'user', text });
+      input.value = '';
+      renderChatMessages();
+
+      const btn = document.getElementById('btn-send-chat');
+      btn.disabled = true;
+
+      const nicheCtx = document.getElementById('brand-niche-select').value;
+      const brandCtx = document.getElementById('brand-name-input').value || 'Thương hiệu đang khởi tạo';
+      const sysPrompt = `Bạn là ${ag.name}, giữ chức vụ "${ag.role}" tại Công ty Nguyễn Minh (Agency Tư vấn Thương hiệu & Marketing Tự động 24/7). Hãy tư vấn thực chiến, ngắn gọn, đi thẳng vào giải pháp bằng tiếng Việt cho khách hàng đang làm lĩnh vực "${nicheCtx}", tên dự kiến "${brandCtx}".`;
+
+      const reply = await callGeminiAPI(text, sysPrompt, ag.creativity);
+      const finalReply = reply || `Với góc độ ${ag.role}, tôi khuyên bạn nên tập trung vào điểm khác biệt cốt lõi trong ngành ${nicheCtx}, xây dựng thông điệp nhất quán trên mạng xã hội và đo lường phản hồi khách hàng ngay trong 2 tuần đầu tiên.`;
+
+      state.chatHistory.push({
+        sender: 'ai',
+        agentName: `${ag.name} (${ag.role})`,
+        text: finalReply
+      });
+      saveState();
+      renderChatMessages();
+      btn.disabled = false;
+    }
+
+    function sendToLogoStudio() {
+      if (state.lastStrategyData) {
+        document.getElementById('logo-brand-text').value = state.lastStrategyData.brandName.toUpperCase();
+        document.getElementById('logo-tagline-text').value = state.lastStrategyData.niche.toUpperCase();
+      }
+      switchMainView('logo');
+      renderLiveLogos();
+      showToast('Đã đồng bộ thương hiệu sang Studio Logo & Brand Book!', 'info');
+    }
+
+    function setLogoColors(primary, secondary, bg) {
+      state.logoPrimary = primary;
+      state.logoSecondary = secondary;
+      state.logoBg = bg;
+      renderLiveLogos();
+    }
+
+    function getMotifSvgPath(motif, color1, color2, brandInitials = 'NM') {
+      const icons = {
+        crown: `<path d="M12 36 L18 16 L32 26 L40 10 L48 26 L62 16 L68 36 Z" fill="url(#gradLogo)"/><rect x="12" y="39" width="56" height="5" rx="2.5" fill="${color2}"/>`,
+        diamond: `<polygon points="40,8 68,28 40,48 12,28" fill="url(#gradLogo)"/><polygon points="40,15 58,28 40,41 22,28" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>`,
+        flame: `<path d="M40 8 C54 20, 62 32, 52 44 C46 50, 32 50, 26 42 C20 34, 28 22, 36 16 C35 24, 42 26, 40 8 Z" fill="url(#gradLogo)"/>`,
+        leaf: `<path d="M40 10 C60 14, 66 34, 40 48 C14 34, 20 14, 40 10 Z" fill="url(#gradLogo)"/><path d="M40 15 L40 45 M40 26 L50 20 M40 34 L30 28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>`,
+        ai: `<rect x="20" y="10" width="40" height="40" rx="10" fill="none" stroke="url(#gradLogo)" stroke-width="3.5"/><circle cx="40" cy="30" r="8" fill="url(#gradLogo)"/><path d="M40 4 V10 M40 50 V56 M14 30 H20 M60 30 H66" stroke="${color2}" stroke-width="3" stroke-linecap="round"/>`,
+        coffee: `<path d="M22 22 H54 V35 C54 43 47 48 38 48 C29 48 22 43 22 35 Z" fill="url(#gradLogo)"/><path d="M54 25 H60 C63 25 65 27 65 30 C65 33 63 35 60 35 H54" fill="none" stroke="${color2}" stroke-width="3"/><path d="M31 12 Q33 16 31 19 M39 10 Q41 15 39 19 M47 12 Q49 16 47 19" stroke="${color1}" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+        fashion: `<circle cx="40" cy="30" r="22" fill="none" stroke="url(#gradLogo)" stroke-width="3"/><text x="40" y="37" text-anchor="middle" fill="${color2}" font-family="Plus Jakarta Sans, serif" font-weight="800" font-size="20">${brandInitials}</text>`,
+        building: `<polygon points="20,48 20,18 38,10 38,48" fill="url(#gradLogo)"/><polygon points="42,48 42,22 60,28 60,48" fill="${color2}"/>`,
+        geometric: `<polygon points="40,10 64,46 16,46" fill="none" stroke="url(#gradLogo)" stroke-width="4"/><circle cx="40" cy="34" r="8" fill="${color2}"/>`
+      };
+      return icons[motif] || icons.crown;
+    }
+
+    function buildLogoSvg(brand, tagline, motif, layout, c1, c2, bgHex, textHex, borderHex, svgId) {
+      const safeBrand = escapeHtml(brand);
+      const safeTagline = escapeHtml(tagline);
+      const initials = safeBrand.split(/\s+/).filter(Boolean).map(w => w[0]).join('').slice(0, 2) || 'NM';
+      const gradId = `grad-${svgId}`;
+      const motifPath = getMotifSvgPath(motif, c1, c2, initials).replace(/url\(#gradLogo\)/g, `url(#${gradId})`);
+
+      if (layout === 'horizontal') {
+        return `
+          <svg id="${escapeAttr(svgId)}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" class="w-full h-40 rounded-2xl shadow-inner">
+            <defs><linearGradient id="${escapeAttr(gradId)}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${escapeAttr(c1)}"/><stop offset="100%" stop-color="${escapeAttr(c2)}"/></linearGradient></defs>
+            <rect width="260" height="160" rx="20" fill="${escapeAttr(bgHex)}"/>
+            <g transform="translate(14, 50) scale(0.95)">${motifPath}</g>
+            <text x="96" y="78" fill="${escapeAttr(textHex)}" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="${brand.length > 11 ? '15' : '18'}" letter-spacing="1.5">${safeBrand}</text>
+            <text x="96" y="98" fill="${escapeAttr(c1)}" font-family="Inter, sans-serif" font-weight="600" font-size="8" letter-spacing="2">${safeTagline}</text>
+          </svg>
+        `;
+      } else if (layout === 'emblem') {
+        return `
+          <svg id="${escapeAttr(svgId)}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" class="w-full h-40 rounded-2xl shadow-inner">
+            <defs><linearGradient id="${escapeAttr(gradId)}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${escapeAttr(c1)}"/><stop offset="100%" stop-color="${escapeAttr(c2)}"/></linearGradient></defs>
+            <rect width="220" height="220" rx="24" fill="${escapeAttr(bgHex)}"/>
+            <circle cx="110" cy="110" r="88" fill="none" stroke="${escapeAttr(borderHex)}" stroke-width="3"/>
+            <circle cx="110" cy="110" r="80" fill="none" stroke="${escapeAttr(c2)}" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <g transform="translate(70, 40)">${motifPath}</g>
+            <text x="110" y="132" text-anchor="middle" fill="${escapeAttr(textHex)}" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="${brand.length > 11 ? '14' : '17'}" letter-spacing="1.5">${safeBrand}</text>
+            <text x="110" y="150" text-anchor="middle" fill="${escapeAttr(c1)}" font-family="Inter, sans-serif" font-weight="600" font-size="7.5" letter-spacing="2">${safeTagline}</text>
+          </svg>
+        `;
+      } else if (layout === 'monogram') {
+        return `
+          <svg id="${escapeAttr(svgId)}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" class="w-full h-40 rounded-2xl shadow-inner">
+            <defs><linearGradient id="${escapeAttr(gradId)}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${escapeAttr(c1)}"/><stop offset="100%" stop-color="${escapeAttr(c2)}"/></linearGradient></defs>
+            <rect width="220" height="220" rx="24" fill="${escapeAttr(bgHex)}"/>
+            <rect x="66" y="34" width="88" height="88" rx="24" fill="none" stroke="url(#${escapeAttr(gradId)})" stroke-width="4"/>
+            <text x="110" y="92" text-anchor="middle" fill="url(#${escapeAttr(gradId)})" font-family="Plus Jakarta Sans, serif" font-weight="800" font-size="38" letter-spacing="2">${initials}</text>
+            <text x="110" y="152" text-anchor="middle" fill="${escapeAttr(textHex)}" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="${brand.length > 11 ? '15' : '18'}" letter-spacing="2">${safeBrand}</text>
+            <text x="110" y="170" text-anchor="middle" fill="${escapeAttr(c1)}" font-family="Inter, sans-serif" font-weight="600" font-size="8" letter-spacing="2.5">${safeTagline}</text>
+          </svg>
+        `;
+      }
+
+      return `
+        <svg id="${escapeAttr(svgId)}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" class="w-full h-40 rounded-2xl shadow-inner">
+          <defs><linearGradient id="${escapeAttr(gradId)}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${escapeAttr(c1)}"/><stop offset="100%" stop-color="${escapeAttr(c2)}"/></linearGradient></defs>
+          <rect width="220" height="220" rx="24" fill="${escapeAttr(bgHex)}"/>
+          <g transform="translate(70, 42)">${motifPath}</g>
+          <text x="110" y="136" text-anchor="middle" fill="${escapeAttr(textHex)}" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="${brand.length > 12 ? '16' : '20'}" letter-spacing="2">${safeBrand}</text>
+          <text x="110" y="158" text-anchor="middle" fill="${escapeAttr(c1)}" font-family="Inter, sans-serif" font-weight="600" font-size="9" letter-spacing="3">${safeTagline}</text>
+        </svg>
+      `;
+    }
+
+    function renderLiveLogos() {
+      const brand = (document.getElementById('logo-brand-text').value || 'NGUYỄN MINH').toUpperCase();
+      const tagline = (document.getElementById('logo-tagline-text').value || 'BRAND & MARKETING AI').toUpperCase();
+      const motif = document.getElementById('logo-icon-select').value;
+      const layout = document.getElementById('logo-layout-select').value;
+      const c1 = state.logoPrimary;
+      const c2 = state.logoSecondary;
+      const bg = state.logoBg;
+
+      const grid = document.getElementById('logo-variants-grid');
+      const variants = [
+        { title: 'Bản 01: Nền Tối Sang Trọng', bgHex: bg, textHex: '#FFFFFF', borderHex: c1 },
+        { title: 'Bản 02: Nền Sáng In Ấn', bgHex: '#F8FAFC', textHex: '#0F172A', borderHex: c2 },
+        { title: 'Bản 03: Nền Đậm Nổi Bật', bgHex: '#111827', textHex: c2, borderHex: c1 }
+      ];
+
+      grid.innerHTML = variants.map((v, idx) => {
+        const svgId = `brand-svg-${idx}`;
+        const svgMarkup = buildLogoSvg(brand, tagline, motif, layout, c1, c2, v.bgHex, v.textHex, v.borderHex, svgId);
+        return `
+          <div class="p-3.5 rounded-2xl bg-gray-900/90 border border-gray-800 flex flex-col justify-between gap-3">
+            <div class="text-[11px] font-bold text-gray-300 text-center">${v.title}</div>
+            ${svgMarkup}
+            <button type="button" onclick="downloadSvgLogo('${svgId}', '${brand}-logo-${idx + 1}.svg')" class="w-full py-2 rounded-xl bg-gray-800 hover:bg-emerald-600 text-white text-xs font-semibold transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-download"></i> Tải Vector SVG
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      const mockupGrid = document.getElementById('logo-mockup-grid');
+      if (mockupGrid) {
+        mockupGrid.innerHTML = `
+          <div class="p-4 rounded-2xl bg-gradient-to-br from-gray-900 to-gray-950 border border-gray-800 flex flex-col justify-between h-36 relative overflow-hidden">
+            <div class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Danh Thiếp Doanh Nghiệp</div>
+            <div class="my-auto">
+              <div class="font-display font-extrabold text-sm tracking-wider" style="color:${c1}">${escapeHtml(brand)}</div>
+              <div class="text-[9px] text-gray-400 tracking-widest">${escapeHtml(tagline)}</div>
+            </div>
+            <div class="text-[10px] text-gray-400 flex justify-between border-t border-gray-800 pt-1.5">
+              <span>CEO / Founder</span>
+              <span>www.${brand.toLowerCase().replace(/[^a-z0-9]/g, '') || 'nguyenminh'}.vn</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-900 border border-gray-700 flex flex-col items-center justify-center h-36 text-center shadow-inner relative">
+            <div class="text-[9px] uppercase tracking-widest text-gray-500 absolute top-2.5 left-3">Biển Hiệu Văn Phòng</div>
+            <div class="px-4 py-2.5 rounded-xl border bg-gray-950/90 shadow-lg" style="border-color:${c1}">
+              <div class="font-display font-extrabold text-base tracking-widest text-white">${escapeHtml(brand)}</div>
+              <div class="text-[8px] font-bold tracking-widest mt-0.5" style="color:${c2}">${escapeHtml(tagline)}</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-gray-900 border border-gray-800 flex flex-col justify-between h-36">
+            <div class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Fanpage & TikTok Profile</div>
+            <div class="flex items-center gap-3 my-auto">
+              <div class="w-12 h-12 rounded-full flex items-center justify-center font-display font-extrabold text-sm text-gray-950 shrink-0 shadow-lg" style="background: linear-gradient(135deg, ${c1}, ${c2})">
+                ${escapeHtml(brand.slice(0, 2))}
+              </div>
+              <div class="overflow-hidden">
+                <div class="font-bold text-xs text-white truncate">${escapeHtml(brand)} Official <i class="fa-solid fa-circle-check text-cyan-400 text-[10px]"></i></div>
+                <div class="text-[10px] text-gray-400 truncate">@${brand.toLowerCase().replace(/[^a-z0-9]/g, '') || 'nguyenminh'}</div>
+                <div class="text-[10px] text-emerald-400 mt-0.5">128.5K Người theo dõi</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function downloadSvgLogo(svgId, filename) {
+      const svgEl = document.getElementById(svgId);
+      if (!svgEl) return;
+      const serializer = new XMLSerializer();
+      const source = serializer.serializeToString(svgEl);
+      const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Đã tải xuống file logo vector: ${filename}`, 'success');
+    }
+
+    function exportBrandBook() {
+      const brand = (document.getElementById('logo-brand-text').value || 'NGUYỄN MINH').toUpperCase();
+      const tagline = (document.getElementById('logo-tagline-text').value || 'BRAND & MARKETING AI').toUpperCase();
+      const c1 = state.logoPrimary;
+      const c2 = state.logoSecondary;
+      const bg = state.logoBg;
+      const strat = state.lastStrategyData || {
+        niche: document.getElementById('brand-niche-select').value,
+        slogan: tagline,
+        audience: 'Khách hàng mục tiêu hiện đại yêu thích chất lượng',
+        rawText: 'Định vị thương hiệu chuyên nghiệp, đồng bộ từ nhận diện thị giác đến chiến lược truyền thông đa kênh.'
+      };
+      const firstSvg = document.getElementById('brand-svg-0') ? document.getElementById('brand-svg-0').outerHTML : '';
+
+      const htmlDoc = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Cẩm Nang Thương Hiệu (Brand Book) - ${escapeHtml(brand)}</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 40px; }
+    .page { max-width: 850px; margin: 0 auto; background: #fff; padding: 48px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+    .header { border-bottom: 3px solid ${c1}; padding-bottom: 24px; margin-bottom: 32px; display: flex; justify-content: space-between; align-items: center; }
+    .badge { background: ${c1}; color: #fff; padding: 6px 14px; border-radius: 99px; font-size: 12px; font-weight: bold; }
+    h1 { font-size: 34px; margin: 10px 0 4px; color: #0f172a; }
+    h2 { font-size: 20px; color: ${c1}; border-left: 4px solid ${c2}; padding-left: 12px; margin-top: 32px; }
+    .logo-box { background: ${bg}; padding: 30px; border-radius: 16px; text-align: center; max-width: 280px; margin: 20px auto; }
+    .colors { display: flex; gap: 16px; margin-top: 16px; }
+    .swatch { flex: 1; padding: 20px; border-radius: 12px; color: #fff; font-weight: bold; font-size: 14px; }
+    .footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #64748b; text-align: center; }
+    @media print { body { padding: 0; background: #fff; } .page { box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div>
+        <span class="badge">CẨM NANG THƯƠNG HIỆU CHÍNH THỨC</span>
+        <h1>${escapeHtml(brand)}</h1>
+        <div style="color:#475569;font-style:italic;">"${escapeHtml(strat.slogan)}"</div>
+      </div>
+      <div style="text-align:right;font-size:12px;color:#64748b;">
+        <strong>CÔNG TY NGUYỄN MINH</strong><br/>Brand & Marketing AI 24/7
+      </div>
+    </div>
+
+    <h2>01. Biểu Trưng Chính Thức (Master Logo)</h2>
+    <p>Logo của <strong>${escapeHtml(brand)}</strong> được thiết kế theo tỷ lệ chuẩn, đảm bảo khả năng hiển thị sắc nét trên cả nền tảng kỹ thuật số và ấn phẩm in ấn.</p>
+    <div class="logo-box">${firstSvg}</div>
+
+    <h2>02. Hệ Màu Nhận Diện Thương Hiệu</h2>
+    <div class="colors">
+      <div class="swatch" style="background:${c1}">Màu Chủ Đạo<br/>${c1}</div>
+      <div class="swatch" style="background:${c2}">Màu Nhấn<br/>${c2}</div>
+      <div class="swatch" style="background:${bg}">Màu Nền Tương Phản<br/>${bg}</div>
+    </div>
+
+    <h2>03. Định Vị Chiến Lược & Ngành Hàng</h2>
+    <p><strong>Lĩnh vực hoạt động:</strong> ${escapeHtml(strat.niche)}</p>
+    <p><strong>Khách hàng mục tiêu:</strong> ${escapeHtml(strat.audience)}</p>
+    <div style="background:#f1f5f9;padding:20px;border-radius:12px;white-space:pre-line;line-height:1.6;font-size:14px;">${escapeHtml(strat.rawText)}</div>
+
+    <div class="footer">
+      Tài liệu được khởi tạo tự động bởi Hệ thống AI 24/7 — <strong>Công ty Nguyễn Minh</strong>. Bạn có thể bấm Ctrl+P (hoặc Cmd+P) để lưu thành file PDF chất lượng cao.
+    </div>
+  </div>
+</body>
+</html>`;
+
+      const blob = new Blob([htmlDoc], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Brand-Book-${brand}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Đã xuất Cẩm Nang Thương Hiệu (Brand-Book-${brand}.html)! Mở file và bấm Ctrl+P để lưu PDF.`, 'success');
+    }
+
+    async function generateAILogoConcept() {
+      const brand = document.getElementById('logo-brand-text').value || 'NGUYỄN MINH';
+      const layout = document.getElementById('logo-layout-select').value;
+      const motif = document.getElementById('logo-icon-select').value;
+      const renderArea = document.getElementById('ai-logo-render-area');
+      const btn = document.getElementById('btn-ai-logo-img');
+
+      btn.disabled = true;
+      renderArea.innerHTML = `
+        <div class="w-8 h-8 rounded-full border-2 border-amber-400 border-t-transparent animate-spin mb-2"></div>
+        <p class="text-xs text-amber-300 font-semibold">IRIS-03 (Giám đốc sáng tạo AI) đang dựng bản vẽ Logo...</p>
+      `;
+
+      try {
+        const apiKey = (state.customGeminiKey || '').trim();
+        if (!apiKey) throw new Error('Chưa nhập Gemini API Key');
+
+        const prompt = `Professional luxury minimalist brand logo design for "${brand}", ${layout} layout, incorporating a clean geometric ${motif} emblem, sleek dark obsidian background with glowing metallic accents, high-end vector branding presentation, centered composition.`;
+        const imageModels = ['gemini-3.1-flash-image', 'gemini-2.5-flash-image'];
+
+        let imgUrl = '';
+        for (const imgModel of imageModels) {
+          const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(imgModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+          const response = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts: [{ text: prompt }] }],
+              generationConfig: { responseModalities: ['IMAGE'] }
+            })
+          });
+          if (!response.ok) continue;
+          const result = await response.json();
+          const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+          if (part?.inlineData) {
+            imgUrl = `data:${part.inlineData.mimeType};base64,${part.inlineData.data}`;
+            break;
+          }
+        }
+
+        if (imgUrl) {
+          renderArea.innerHTML = `
+            <img src="${imgUrl}" alt="AI Logo Concept" class="max-h-60 rounded-2xl shadow-2xl border border-amber-500/30 mb-3 object-contain"/>
+            <a href="${imgUrl}" download="${escapeAttr(brand)}-AI-Artwork.png" class="px-4 py-2 rounded-xl bg-amber-500 text-gray-950 font-bold text-xs">
+              <i class="fa-solid fa-download mr-1"></i> Tải Ảnh Logo AI Chất Lượng Cao
+            </a>
+          `;
+          showToast('IRIS-03 đã hoàn thành bản vẽ Logo nghệ thuật!', 'success');
+          return;
+        }
+
+        const fallbackSvg = buildLogoSvg(
+          brand.toUpperCase(),
+          'AI CONCEPT EDITION',
+          motif,
+          layout,
+          state.logoPrimary,
+          state.logoSecondary,
+          state.logoBg,
+          '#FFFFFF',
+          state.logoSecondary,
+          'ai-fallback-svg'
+        );
+        renderArea.innerHTML = `
+          <div class="w-full max-w-xs mx-auto space-y-3">
+            ${fallbackSvg}
+            <button type="button" onclick="downloadSvgLogo('ai-fallback-svg', '${escapeAttr(brand)}-AI-Concept.svg')" class="w-full py-2 rounded-xl bg-amber-500 text-gray-950 font-bold text-xs">
+              <i class="fa-solid fa-download mr-1"></i> Tải Bản Phác Thảo Vector (.SVG)
+            </button>
+          </div>
+        `;
+        showToast('Đã tạo bản phác thảo Logo Vector dự phòng cho bạn.', 'info');
+      } catch (err) {
+        renderArea.innerHTML = `
+          <div class="text-xs text-gray-300 space-y-1.5">
+            <div class="text-amber-400 font-bold"><i class="fa-solid fa-sparkles mr-1"></i> Đã sẵn sàng 3 bản Vector SVG & Mockup phía trên!</div>
+            <p class="text-gray-400">${escapeHtml(err.message)} — Bạn có thể tải trực tiếp file Vector SVG ở trên.</p>
+          </div>
+        `;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function generateAutoMarketing() {
+      const btn = document.getElementById('btn-gen-marketing');
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-spinner animate-spin"></i> PULSE-04 Đang Viết Nội Dung...';
+
+      const info = state.lastStrategyData || {
+        brandName: document.getElementById('logo-brand-text').value || 'Thương Hiệu Mới',
+        niche: document.getElementById('brand-niche-select').value,
+        audience: 'Khách hàng hiện đại yêu thích chất lượng và sự khác biệt'
+      };
+
+      const prompt = `Viết 3 nội dung marketing ngắn gọn bằng tiếng Việt cho thương hiệu "${info.brandName}" thuộc lĩnh vực "${info.niche}", khách hàng mục tiêu "${info.audience}".
+Ngăn cách 3 phần bằng dấu "|||":
+Phần 1: Bài đăng Facebook ra mắt thương hiệu thu hút (kèm emoji & hashtag).
+Phần 2: Kịch bản TikTok 30 giây có Hook 3s đầu cực cuốn.
+Phần 3: Lộ trình Marketing 7 ngày đầu tiên tối ưu chuyển đổi.`;
+
+      const pulseAg = state.agents.find(a => a.id === 'ag-4');
+      const res = await callGeminiAPI(prompt, 'Bạn là chuyên gia Content & Marketing Tự Động 24/7 của Công ty Nguyễn Minh.', pulseAg ? pulseAg.creativity : 92);
+      if (res && res.includes('|||')) {
+        const parts = res.split('|||');
+        document.getElementById('mkt-post-1').textContent = (parts[0] || '').trim();
+        document.getElementById('mkt-post-2').textContent = (parts[1] || '').trim();
+        document.getElementById('mkt-post-3').textContent = (parts[2] || '').trim();
+      } else {
+        document.getElementById('mkt-post-1').textContent = `🚀 CHÍNH THỨC RA MẮT ${info.brandName.toUpperCase()}!\nBạn đang tìm kiếm trải nghiệm ${info.niche} chuẩn mực và khác biệt? ${info.brandName} sinh ra để dành riêng cho bạn.\n🎁 Ưu đãi đặc biệt tuần lễ khai trương dành cho 50 khách hàng đầu tiên!\n#${info.brandName.replace(/\s+/g, '')} #ThuongHieuMoi #CongTyNguyenMinh`;
+        document.getElementById('mkt-post-2').textContent = `[0-3s Hook]: "Đừng chọn ${info.niche} theo cách cũ nữa nếu bạn chưa biết điều này!"\n[4-15s Giải pháp]: Quay cận cảnh quy trình và điểm độc bản của ${info.brandName}.\n[16-30s CTA]: Bấm vào link bên dưới để nhận ưu đãi trải nghiệm ngay hôm nay!`;
+        document.getElementById('mkt-post-3').textContent = `• Ngày 1-2: Teasing bộ nhận diện & câu chuyện thương hiệu.\n• Ngày 3-4: Tung ưu đãi trải nghiệm + Video TikTok giới thiệu.\n• Ngày 5-7: Tổng hợp phản hồi khách hàng thực tế & chạy Ads bám đuổi.`;
+      }
+
+      saveMarketingToHistory(
+        info.brandName,
+        info.niche,
+        document.getElementById('mkt-post-1').textContent.trim(),
+        document.getElementById('mkt-post-2').textContent.trim(),
+        document.getElementById('mkt-post-3').textContent.trim()
+      );
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-rocket"></i> Kích Hoạt AI Viết Chiến Dịch Ngay';
+      showToast('PULSE-04 đã xuất bản xong bộ nội dung Marketing tự động!', 'success');
+    }
+
+    function copyTextById(id) {
+      const text = document.getElementById(id).textContent;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast('Đã sao chép nội dung vào bộ nhớ tạm!', 'success');
+    }
+
+    function requestPlanUpgrade(planName, amount) {
+      if (!state.currentUser) {
+        showToast('Vui lòng đăng nhập để gửi yêu cầu đăng ký gói!', 'error');
+        return;
+      }
+
+      const existingPending = state.orders.find(o =>
+        o.clientUsername === state.currentUser.username &&
+        o.planName === planName &&
+        o.status === 'pending'
+      );
+
+      if (existingPending) {
+        showToast(`Bạn đã có yêu cầu đăng ký "${planName}" đang chờ CEO duyệt. Vui lòng đợi phản hồi!`, 'info');
+        return;
+      }
+
+      const newOrder = {
+        id: 'ORD-' + Math.floor(1000 + Math.random() * 9000),
+        clientName: state.currentUser.name,
+        clientUsername: state.currentUser.username,
+        planName: planName,
+        amount: amount,
+        status: 'pending',
+        createdAt: 'Vừa gửi'
+      };
+
+      state.orders.unshift(newOrder);
+      saveState();
+      renderClientOrders();
+      renderCeoDashboard();
+      showToast(`Đã gửi yêu cầu đăng ký "${planName}"! Chủ tịch Nguyễn Minh sẽ xem xét và phê duyệt sớm nhất.`, 'success');
+    }
+
+    function getBackendBaseUrl() {
+      return (state.backendUrl || '').trim().replace(/\/+$/, '');
+    }
+
+    function getAdminHeaders(extra = {}) {
+      const headers = { ...extra };
+      if (state.adminApiKey) {
+        headers['x-admin-key'] = state.adminApiKey;
+      }
+      return headers;
+    }
+
+    async function syncOrdersFromBackend(silent = true) {
+      const baseUrl = getBackendBaseUrl();
+      if (!baseUrl) return false;
+      try {
+        const res = await fetch(`${baseUrl}/api/orders`, {
+          headers: getAdminHeaders()
+        });
+        if (!res.ok) return false;
+        const data = await res.json();
+        if (!Array.isArray(data.orders)) return false;
+
+        const prevIds = new Set((state.orders || []).map(o => o.id));
+        const mapped = data.orders.map(o => ({
+          id: o.id,
+          orderType: o.order_type || o.orderType || 'product',
+          productId: o.product_id || o.productId || null,
+          clientName: o.client_name || o.clientName || 'Khách Hàng',
+          clientUsername: o.client_username || o.clientUsername || 'guest',
+          planName: o.plan_name || o.planName || 'Sản phẩm',
+          amount: Number(o.amount || 0),
+          status: o.status || 'pending',
+          createdAt: o.created_at
+            ? new Date(o.created_at).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })
+            : (o.createdAt || 'Vừa xong')
+        }));
+
+        const brandNewOrders = mapped.filter(o => !prevIds.has(o.id) && o.status === 'pending');
+        if (brandNewOrders.length > 0) {
+          if (!Array.isArray(state.adminOrderAlerts)) state.adminOrderAlerts = [];
+          brandNewOrders.forEach(o => {
+            state.adminOrderAlerts.unshift({
+              id: 'ALT-' + o.id + '-' + Date.now(),
+              orderId: o.id,
+              message: `Khách "${o.clientName}" (${o.clientUsername}) vừa đặt mua "${o.planName}" (${Number(o.amount).toLocaleString('vi-VN')}đ)`,
+              createdAt: o.createdAt,
+              unread: true
+            });
+          });
+          state.adminOrderAlerts = state.adminOrderAlerts.slice(0, 20);
+          if (state.currentUser && state.currentUser.role === 'owner') {
+            showToast(`Có ${brandNewOrders.length} đơn hàng mới đổ về tài khoản Admin!`, 'ceo');
+          }
+        }
+
+        state.orders = mapped;
+        saveState();
+        renderClientOrders();
+        renderCeoDashboard();
+        return true;
+      } catch (err) {
+        if (!silent) showToast('Không thể kết nối Backend API để đồng bộ đơn hàng.', 'error');
+        return false;
+      }
+    }
+
+    async function buyProduct(productId) {
+      if (!state.currentUser) {
+        showToast('Vui lòng đăng nhập để mua sản phẩm!', 'error');
+        return;
+      }
+      const prod = (state.products || []).find(p => p.id === productId);
+      if (!prod) return;
+
+      const timeStr = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' hôm nay';
+      const orderId = 'PRD-ORD-' + Math.floor(1000 + Math.random() * 9000);
+      const newOrder = {
+        id: orderId,
+        orderType: 'product',
+        productId: prod.id,
+        clientName: state.currentUser.name,
+        clientUsername: state.currentUser.username,
+        planName: `[Sản phẩm] ${prod.name}`,
+        amount: prod.price,
+        status: 'pending',
+        createdAt: timeStr
+      };
+
+      const baseUrl = getBackendBaseUrl();
+      if (baseUrl) {
+        try {
+          const res = await fetch(`${baseUrl}/api/orders`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              id: orderId,
+              orderType: 'product',
+              productId: prod.id,
+              clientName: state.currentUser.name,
+              clientUsername: state.currentUser.username,
+              planName: `[Sản phẩm] ${prod.name}`,
+              amount: prod.price
+            })
+          });
+          if (res.ok) {
+            await syncOrdersFromBackend(true);
+            showToast(`Đã gửi đơn mua "${prod.name}" lên server về tài khoản Admin!`, 'success');
+            return;
+          }
+        } catch (err) {
+          showToast('Lỗi kết nối server, đơn hàng tạm lưu cục bộ trên máy này.', 'error');
+        }
+      }
+
+      state.orders.unshift(newOrder);
+      if (!Array.isArray(state.adminOrderAlerts)) state.adminOrderAlerts = [];
+      state.adminOrderAlerts.unshift({
+        id: 'ALT-' + Date.now(),
+        orderId: newOrder.id,
+        message: `Khách "${state.currentUser.name}" (${state.currentUser.username}) vừa đặt mua "${prod.name}" (${Number(prod.price).toLocaleString('vi-VN')}đ)`,
+        createdAt: timeStr,
+        unread: true
+      });
+      state.adminOrderAlerts = state.adminOrderAlerts.slice(0, 20);
+
+      saveState();
+      renderStoreProducts();
+      renderClientOrders();
+      renderCeoDashboard();
+      showToast(`Đã gửi đơn mua "${prod.name}" về tài khoản Admin!`, 'success');
+    }
+
+    function clearAdminOrderAlerts() {
+      if (!Array.isArray(state.adminOrderAlerts)) state.adminOrderAlerts = [];
+      state.adminOrderAlerts.forEach(a => { a.unread = false; });
+      saveState();
+      renderCeoDashboard();
+      showToast('Đã đánh dấu toàn bộ thông báo đơn hàng là đã xem.', 'info');
+    }
+
+    function renderStoreProducts() {
+      const grid = document.getElementById('store-products-grid');
+      if (!grid) return;
+      const prods = state.products || [];
+      grid.innerHTML = prods.map(p => `
+        <div class="glass rounded-3xl p-6 border border-gray-800 flex flex-col justify-between">
+          <div>
+            <div class="text-[11px] font-bold uppercase text-cyan-400">${escapeHtml(p.category)} • ${escapeHtml(p.id)}</div>
+            <h3 class="font-display text-lg font-extrabold text-white mt-1.5">${escapeHtml(p.name)}</h3>
+            <div class="font-display text-2xl font-extrabold text-emerald-400 mt-2">${Number(p.price || 0).toLocaleString('vi-VN')}đ</div>
+            <p class="text-xs text-gray-300 mt-2.5 leading-relaxed">${escapeHtml(p.desc)}</p>
+          </div>
+          <button type="button" onclick="buyProduct('${escapeAttr(p.id)}')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:opacity-95 text-gray-950 font-extrabold text-xs shadow-lg transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-cart-plus"></i> Mua Ngay (Gửi Về Admin)
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function renderClientOrders() {
+      const list = document.getElementById('client-orders-list');
+      const prodList = document.getElementById('client-product-orders-list');
+      if (!list || !state.currentUser) return;
+      const myOrders = state.orders.filter(o => o.clientUsername === state.currentUser.username);
+      if (myOrders.length === 0) {
+        list.innerHTML = '<p class="text-gray-400">Bạn chưa gửi yêu cầu đăng ký gói nâng cấp nào.</p>';
+        return;
+      }
+      const formatOrderRow = (o) => {
+        const badge = o.status === 'approved'
+          ? '<span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 font-bold">Đã Duyệt</span>'
+          : o.status === 'rejected'
+          ? '<span class="px-2.5 py-1 rounded-full bg-red-500/20 text-red-400 font-bold">Từ Chối</span>'
+          : '<span class="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold">Chờ Admin Duyệt</span>';
+        return `
+          <div class="p-3.5 rounded-2xl bg-gray-900/90 border border-gray-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-bold text-white">${escapeHtml(o.planName)}</span> • <span class="text-emerald-400 font-bold">${Number(o.amount || 0).toLocaleString('vi-VN')}đ</span>
+              <div class="text-[11px] text-gray-400">Mã đơn: ${escapeHtml(o.id)} | Thời gian: ${escapeHtml(o.createdAt)}</div>
+            </div>
+            ${badge}
+          </div>
+        `;
+      };
+
+      list.innerHTML = myOrders.map(formatOrderRow).join('');
+      if (prodList) {
+        const myProdOrders = myOrders.filter(o => o.orderType === 'product');
+        prodList.innerHTML = myProdOrders.length > 0
+          ? myProdOrders.map(formatOrderRow).join('')
+          : '<p class="text-gray-400">Bạn chưa đặt mua sản phẩm nào.</p>';
+      }
+    }
+
+    function switchCeoTab(tab) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') {
+        showToast('Bạn không có quyền truy cập!', 'error');
+        return;
+      }
+
+      const hrPanel = document.getElementById('ceo-panel-hr-monitor');
+      const ordersPanel = document.getElementById('ceo-panel-orders');
+      const btnHr = document.getElementById('ceotab-hr-monitor');
+      const btnOrders = document.getElementById('ceotab-orders');
+
+      if (tab === 'hr-monitor') {
+        hrPanel.classList.remove('hidden');
+        ordersPanel.classList.add('hidden');
+        btnHr.className = 'flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition bg-amber-500 text-gray-950 shadow';
+        btnOrders.className = 'flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition text-gray-400 hover:text-white flex items-center justify-center gap-2';
+      } else {
+        ordersPanel.classList.remove('hidden');
+        hrPanel.classList.add('hidden');
+        btnOrders.className = 'flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition bg-emerald-500 text-gray-950 shadow flex items-center justify-center gap-2';
+        btnHr.className = 'flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold transition text-gray-400 hover:text-white';
+      }
+    }
+
+    function renderCeoDashboard() {
+      const staffList = document.getElementById('ceo-staff-list');
+      const liveSessions = document.getElementById('ceo-live-sessions');
+      const ordersList = document.getElementById('ceo-orders-list');
+      if (!staffList || !liveSessions || !ordersList) return;
+
+      const pendingOrders = state.orders.filter(o => o.status === 'pending');
+      const approvedRevenue = state.orders
+        .filter(o => o.status === 'approved')
+        .reduce((sum, o) => sum + o.amount, 0);
+
+      document.getElementById('stat-total-sessions').textContent = state.sessions.length;
+      document.getElementById('stat-pending-orders').textContent = pendingOrders.length;
+      document.getElementById('stat-approved-revenue').textContent = approvedRevenue.toLocaleString('vi-VN') + 'đ';
+      document.getElementById('ceotab-orders-count').textContent = pendingOrders.length;
+
+      const navBadge = document.getElementById('ceo-pending-badge');
+      if (pendingOrders.length > 0) {
+        navBadge.textContent = pendingOrders.length;
+        navBadge.classList.remove('hidden');
+      } else {
+        navBadge.classList.add('hidden');
+      }
+
+      staffList.innerHTML = state.agents.map(ag => `
+        <div class="p-4 rounded-2xl bg-gray-900/90 border ${ag.status === 'online' ? 'border-gray-800' : 'border-red-900/40 opacity-70'} flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full ${ag.status === 'online' ? 'bg-emerald-400 pulse-dot' : 'bg-gray-500'}"></span>
+              <span class="font-display font-bold text-sm text-white">${escapeHtml(ag.name)}</span>
+              <span class="px-2 py-0.5 rounded-md bg-gray-800 text-[11px] text-cyan-400 font-semibold">${escapeHtml(ag.role)}</span>
+            </div>
+            <p class="text-xs text-gray-400"><i class="fa-solid fa-wave-square mr-1 text-emerald-400"></i> Tác vụ 24/7: ${escapeHtml(ag.task)}</p>
+            <div class="flex items-center gap-2 pt-1">
+              <span class="text-[11px] text-gray-400">Sáng tạo: <strong class="text-amber-400">${ag.creativity}%</strong></span>
+              <input type="range" min="50" max="100" value="${ag.creativity}" onchange="updateAgentCreativity('${ag.id}', this.value)" class="w-24 accent-amber-400 cursor-pointer">
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="toggleAgentStatus('${ag.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${ag.status === 'online' ? 'bg-emerald-500/15 text-emerald-400 hover:bg-emerald-500/25' : 'bg-gray-800 text-gray-300 hover:bg-gray-700'}">
+              ${ag.status === 'online' ? '<i class="fa-solid fa-pause mr-1"></i>Tạm nghỉ' : '<i class="fa-solid fa-play mr-1"></i>Kích hoạt'}
+            </button>
+            <button onclick="removeAgent('${ag.id}')" class="p-2 rounded-xl bg-red-500/10 hover:bg-red-500/25 text-red-400 text-xs transition" title="Sa thải nhân sự AI">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      liveSessions.innerHTML = state.sessions.map(ses => `
+        <div class="p-3.5 rounded-2xl bg-gray-900/95 border border-gray-800 space-y-2">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-bold text-white">${escapeHtml(ses.brandName)}</span>
+              <span class="text-[11px] text-gray-400"> • Khách: ${escapeHtml(ses.clientName)}</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-400 text-[10px] font-bold">${escapeHtml(ses.status)}</span>
+          </div>
+          <p class="text-[11px] text-gray-300">${escapeHtml(ses.summary)}</p>
+          <div class="text-[11px] text-gray-500">Phụ trách: <span class="text-emerald-400 font-medium">${escapeHtml(ses.handledBy)}</span></div>
+          ${ses.ceoNote ? `<div class="p-2 rounded-xl bg-amber-500/15 border border-amber-500/30 text-[11px] text-amber-300"><strong><i class="fa-solid fa-crown mr-1"></i>Can thiệp của CEO:</strong> ${escapeHtml(ses.ceoNote)}</div>` : ''}
+          <button onclick="openInterveneModal('${ses.id}')" class="w-full py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500 text-amber-300 hover:text-gray-950 font-bold text-xs transition">
+            <i class="fa-solid fa-hand-sparkles mr-1"></i> Can Thiệp Trực Tiếp Phiên Này
+          </button>
+        </div>
+      `).join('');
+
+      const alertsBox = document.getElementById('ceo-order-alerts-box');
+      if (alertsBox) {
+        const alerts = state.adminOrderAlerts || [];
+        if (alerts.length > 0) {
+          alertsBox.innerHTML = alerts.slice(0, 5).map(al => `
+            <div class="p-3 rounded-2xl ${al.unread ? 'bg-emerald-500/15 border border-emerald-500/40 text-emerald-200' : 'bg-gray-900/70 border border-gray-800 text-gray-400'} flex items-center justify-between gap-2 text-xs">
+              <div><i class="fa-solid fa-bell mr-1.5 text-emerald-400"></i> ${escapeHtml(al.message)}</div>
+              <span class="text-[11px] font-mono shrink-0">${escapeHtml(al.createdAt)}</span>
+            </div>
+          `).join('');
+        } else {
+          alertsBox.innerHTML = '';
+        }
+      }
+
+      ordersList.innerHTML = state.orders.map(ord => `
+        <div class="p-4 rounded-2xl bg-gray-900/95 border ${ord.status === 'pending' ? 'border-amber-500/50' : 'border-gray-800'} flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold text-cyan-400">${escapeHtml(ord.id)} • ${escapeHtml(ord.createdAt)}</span>
+              ${ord.status === 'approved'
+                ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[11px] font-bold">Đã Duyệt</span>'
+                : ord.status === 'rejected'
+                ? '<span class="px-2.5 py-0.5 rounded-full bg-red-500/20 text-red-400 text-[11px] font-bold">Đã Từ Chối</span>'
+                : '<span class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[11px] font-bold animate-pulse">Chờ Duyệt</span>'}
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white">${escapeHtml(ord.clientName)} <span class="text-xs font-normal text-gray-400">(${escapeHtml(ord.clientUsername)})</span></div>
+              <div class="text-xs text-gray-300 mt-0.5">Đăng ký: <strong class="text-amber-400">${escapeHtml(ord.planName)}</strong> — Số tiền: <strong class="text-emerald-400">${Number(ord.amount || 0).toLocaleString('vi-VN')}đ</strong></div>
+            </div>
+          </div>
+
+          ${ord.status === 'pending' ? `
+            <div class="flex gap-2 pt-1">
+              <button onclick="approveOrder('${ord.id}')" class="flex-1 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-gray-950 font-extrabold text-xs transition">
+                <i class="fa-solid fa-check mr-1"></i> Duyệt & Kích Hoạt Gói
+              </button>
+              <button onclick="rejectOrder('${ord.id}')" class="px-4 py-2.5 rounded-xl bg-red-500/20 hover:bg-red-500 text-red-300 hover:text-white font-bold text-xs transition">
+                Từ Chối
+              </button>
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    async function approveOrder(orderId) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') {
+        showToast('Chỉ Chủ sở hữu mới có quyền duyệt đơn!', 'error');
+        return;
+      }
+      const ord = state.orders.find(o => o.id === orderId);
+      if (!ord) return;
+      ord.status = 'approved';
+
+      const baseUrl = getBackendBaseUrl();
+      if (baseUrl) {
+        try {
+          await fetch(`${baseUrl}/api/orders/${encodeURIComponent(orderId)}`, {
+            method: 'PATCH',
+            headers: getAdminHeaders({ 'Content-Type': 'application/json' }),
+            body: JSON.stringify({ status: 'approved' })
+          });
+        } catch (err) {}
+      }
+
+      saveState();
+      renderCeoDashboard();
+      renderClientOrders();
+      showToast(`Chủ tịch đã duyệt đơn ${ord.id} và kích hoạt "${ord.planName}" cho ${ord.clientName}!`, 'ceo');
+    }
+
+    async function rejectOrder(orderId) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') {
+        showToast('Chỉ Chủ sở hữu mới có quyền từ chối đơn!', 'error');
+        return;
+      }
+      const ord = state.orders.find(o => o.id === orderId);
+      if (!ord) return;
+      ord.status = 'rejected';
+
+      const baseUrl = getBackendBaseUrl();
+      if (baseUrl) {
+        try {
+          await fetch(`${baseUrl}/api/orders/${encodeURIComponent(orderId)}`, {
+            method: 'PATCH',
+            headers: getAdminHeaders({ 'Content-Type': 'application/json' }),
+            body: JSON.stringify({ status: 'rejected' })
+          });
+        } catch (err) {}
+      }
+
+      saveState();
+      renderCeoDashboard();
+      renderClientOrders();
+      showToast(`Đã từ chối đơn hàng ${ord.id}.`, 'error');
+    }
+
+    function toggleAgentStatus(id) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const ag = state.agents.find(a => a.id === id);
+      if (!ag) return;
+      ag.status = ag.status === 'online' ? 'paused' : 'online';
+      saveState();
+      renderLiveStaffStrip();
+      populateChatExperts();
+      renderCeoDashboard();
+      showToast(`Đã cập nhật trạng thái nhân sự ${ag.name}: ${ag.status === 'online' ? 'Trực 24/7' : 'Tạm nghỉ'}.`, 'ceo');
+    }
+
+    function updateAgentCreativity(id, val) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const ag = state.agents.find(a => a.id === id);
+      if (ag) {
+        ag.creativity = parseInt(val, 10);
+        saveState();
+        populateChatExperts();
+        renderCeoDashboard();
+        showToast(`Đã điều chỉnh chỉ số sáng tạo của ${ag.name} thành ${val}%.`, 'ceo');
+      }
+    }
+
+    function removeAgent(id) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      if (state.agents.length <= 1) {
+        showToast('Công ty cần giữ lại ít nhất 1 nhân sự AI để duy trì vận hành!', 'error');
+        return;
+      }
+      const removedAgent = state.agents.find(a => a.id === id);
+      state.agents = state.agents.filter(a => a.id !== id);
+      if (removedAgent) {
+        state.sessions.forEach(s => {
+          if (s.handledBy && s.handledBy.includes(removedAgent.name)) {
+            s.handledBy = s.handledBy.replace(removedAgent.name, 'ATLAS-01').replace(/\s*&\s*ATLAS-01(?=.*ATLAS-01)/g, '');
+          }
+        });
+      }
+      saveState();
+      renderLiveStaffStrip();
+      populateChatExperts();
+      renderCeoDashboard();
+      showToast('Đã gỡ bỏ nhân sự AI khỏi danh sách vận hành.', 'ceo');
+    }
+
+    function openHireModal() {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      document.getElementById('hire-modal').classList.remove('hidden');
+    }
+    function closeHireModal() { document.getElementById('hire-modal').classList.add('hidden'); }
+
+    function handleHireAgent(e) {
+      e.preventDefault();
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const name = document.getElementById('new-agent-name').value.trim().toUpperCase();
+      const role = document.getElementById('new-agent-role').value.trim();
+      const creativity = parseInt(document.getElementById('new-agent-creativity').value, 10);
+
+      state.agents.push({
+        id: 'ag-' + Date.now(),
+        name,
+        role,
+        status: 'online',
+        task: 'Vận hành chuyên môn 24/7 theo lệnh CEO',
+        creativity
+      });
+
+      saveState();
+      closeHireModal();
+      renderLiveStaffStrip();
+      populateChatExperts();
+      renderCeoDashboard();
+      showToast(`Đã tuyển dụng và kích hoạt nhân viên AI mới: ${name}!`, 'ceo');
+    }
+
+    function applyGlobalCeoRule() {
+      if (!state.currentUser || state.currentUser.role !== 'owner') {
+        showToast('Chỉ Chủ sở hữu mới có quyền ban hành chỉ thị!', 'error');
+        return;
+      }
+      const rule = document.getElementById('ceo-global-rule-input').value.trim();
+      state.ceoGlobalRule = rule;
+      saveState();
+      const banner = document.getElementById('ceo-directive-banner');
+      if (rule) {
+        banner.classList.remove('hidden');
+        showToast('Đã ban hành mệnh lệnh tối cao! Toàn bộ AI sẽ tuân thủ chỉ thị này.', 'ceo');
+      } else {
+        banner.classList.add('hidden');
+        showToast('Đã gỡ bỏ chỉ thị đặc biệt.', 'info');
+      }
+    }
+
+    function openInterveneModal(sessionId) {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const ses = state.sessions.find(s => s.id === sessionId);
+      if (!ses) return;
+      state.activeInterveneId = sessionId;
+      document.getElementById('intervene-session-info').innerHTML = `
+        <div><strong>Thương hiệu:</strong> ${escapeHtml(ses.brandName)} (${escapeHtml(ses.niche)})</div>
+        <div><strong>Khách hàng:</strong> ${escapeHtml(ses.clientName)} | <strong>AI phụ trách:</strong> ${escapeHtml(ses.handledBy)}</div>
+      `;
+      document.getElementById('intervene-message-input').value = ses.ceoNote || '';
+      document.getElementById('intervene-modal').classList.remove('hidden');
+    }
+
+    function closeInterveneModal() {
+      document.getElementById('intervene-modal').classList.add('hidden');
+      state.activeInterveneId = null;
+    }
+
+    function submitIntervention() {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const msg = document.getElementById('intervene-message-input').value.trim();
+      const ses = state.sessions.find(s => s.id === state.activeInterveneId);
+      if (ses) {
+        ses.ceoNote = msg;
+        ses.status = 'CEO đã trực tiếp can thiệp';
+
+        if (msg) {
+          state.chatHistory.push({ sender: 'ceo', text: `[Về dự án ${ses.brandName}]: ${msg}` });
+          renderChatMessages();
+        }
+
+        if (state.lastStrategyData && state.lastStrategyData.brandName === ses.brandName) {
+          const noteBox = document.getElementById('res-ceo-note');
+          if (msg) {
+            noteBox.classList.remove('hidden');
+            document.getElementById('res-ceo-note-text').textContent = msg;
+          } else {
+            noteBox.classList.add('hidden');
+          }
+        }
+        saveState();
+        renderCeoDashboard();
+        showToast(`Đã gửi can thiệp trực tiếp vào phiên của "${ses.brandName}"!`, 'ceo');
+      }
+      closeInterveneModal();
+    }
+
+    function openCeoSettingsModal() {
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      document.getElementById('ceo-settings-modal').classList.remove('hidden');
+    }
+    function closeCeoSettingsModal() { document.getElementById('ceo-settings-modal').classList.add('hidden'); }
+
+    function handleChangeCeoPassword(e) {
+      e.preventDefault();
+      if (!state.currentUser || state.currentUser.role !== 'owner') return;
+      const currentPass = document.getElementById('current-ceo-pass').value.trim();
+      const p1 = document.getElementById('new-ceo-pass').value.trim();
+      const p2 = document.getElementById('confirm-ceo-pass').value.trim();
+
+      if (currentPass !== state.ceoPassword) {
+        showToast('Mật khẩu hiện tại không đúng!', 'error');
+        return;
+      }
+      if (p1 !== p2) {
+        showToast('Mật khẩu xác nhận không khớp!', 'error');
+        return;
+      }
+      state.ceoPassword = p1;
+      saveState();
+      closeCeoSettingsModal();
+      document.getElementById('current-ceo-pass').value = '';
+      document.getElementById('new-ceo-pass').value = '';
+      document.getElementById('confirm-ceo-pass').value = '';
+      showToast('Đã cập nhật mật khẩu Chủ Sở Hữu (CEO) thành công!', 'ceo');
+    }
+
+    let audioCtx = null;
+    let ambientPlaying = false;
+    let ambientNodes = [];
+    let ambientMasterGain = null;
+
+    function updateAmbientVolume(val) {
+      const pct = Math.max(0, Math.min(100, parseInt(val, 10) || 0));
+      const lbl = document.getElementById('ambient-volume-label');
+      if (lbl) lbl.textContent = `${pct}%`;
+      if (ambientMasterGain && audioCtx) {
+        ambientMasterGain.gain.setValueAtTime((pct / 100) * 0.1, audioCtx.currentTime);
+      }
+    }
+
+    function resetDemoData() {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      state = {
+        ...JSON.parse(JSON.stringify(defaultState)),
+        currentUser: state.currentUser,
+        authRoleTab: 'client',
+        isRegisterMode: false,
+        activeInterveneId: null,
+        logoPrimary: '#10B981',
+        logoSecondary: '#06B6D4',
+        logoBg: '#090D16',
+        lastStrategyData: null
+      };
+      closeApiConfigModal();
+      renderLiveStaffStrip();
+      populateChatExperts();
+      renderChatMessages();
+      renderLiveLogos();
+      renderClientOrders();
+      renderCeoDashboard();
+      renderMarketingHistory();
+      showToast('Đã khôi phục dữ liệu mặc định của hệ thống!', 'success');
+    }
+
+    function toggleAmbientMusic() {
+      const headerBtn = document.getElementById('header-music-btn');
+      const headerLabel = document.getElementById('header-music-label');
+      const modalBtn = document.getElementById('modal-music-btn');
+
+      if (!ambientPlaying) {
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!audioCtx) audioCtx = new AudioContextClass();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+
+          const freqs = [261.63, 392.00, 587.33, 659.25];
+          const volSlider = document.getElementById('ambient-volume-slider');
+          const pct = volSlider ? (parseInt(volSlider.value, 10) || 35) : 35;
+          ambientMasterGain = audioCtx.createGain();
+          ambientMasterGain.gain.setValueAtTime((pct / 100) * 0.1, audioCtx.currentTime);
+          ambientMasterGain.connect(audioCtx.destination);
+          const masterGain = ambientMasterGain;
+
+          ambientNodes = freqs.map((f, idx) => {
+            const osc = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            osc.type = idx % 2 === 0 ? 'sine' : 'triangle';
+            osc.frequency.setValueAtTime(f, audioCtx.currentTime);
+            g.gain.setValueAtTime(1 / freqs.length, audioCtx.currentTime);
+            osc.connect(g);
+            g.connect(masterGain);
+            osc.start();
+            return { osc, g };
+          });
+
+          ambientPlaying = true;
+          if (headerBtn) headerBtn.classList.add('border-emerald-500/50', 'text-emerald-400', 'bg-emerald-500/10');
+          if (headerLabel) headerLabel.textContent = 'Đang Phát';
+          if (modalBtn) modalBtn.textContent = 'Tắt Nhạc';
+          showToast('Đã bật nhạc nền Ambient Focus hỗ trợ sáng tạo!', 'info');
+        } catch (err) {
+          showToast('Trình duyệt chặn phát âm thanh tự động. Hãy tương tác lại và thử lần nữa.', 'error');
+        }
+      } else {
+        ambientNodes.forEach(({ osc }) => {
+          try { osc.stop(); osc.disconnect(); } catch (e) {}
+        });
+        ambientNodes = [];
+        ambientPlaying = false;
+        if (headerBtn) headerBtn.classList.remove('border-emerald-500/50', 'text-emerald-400', 'bg-emerald-500/10');
+        if (headerLabel) headerLabel.textContent = 'Nhạc Nền';
+        if (modalBtn) modalBtn.textContent = 'Bật Nhạc';
+        showToast('Đã tắt nhạc nền.', 'info');
+      }
+    }
+
+    function openApiConfigModal() {
+      const inp = document.getElementById('custom-gemini-key');
+      if (inp) inp.value = state.customGeminiKey || '';
+      const modSel = document.getElementById('custom-gemini-model');
+      if (modSel) modSel.value = state.customGeminiModel || 'gemini-3.8-flash';
+      const beInp = document.getElementById('custom-backend-url');
+      if (beInp) beInp.value = state.backendUrl || '';
+      const admInp = document.getElementById('custom-admin-key');
+      if (admInp) admInp.value = state.adminApiKey || '';
+      const modalBtn = document.getElementById('modal-music-btn');
+      if (modalBtn) modalBtn.textContent = ambientPlaying ? 'Tắt Nhạc' : 'Bật Nhạc';
+      document.getElementById('api-config-modal').classList.remove('hidden');
+    }
+
+    function closeApiConfigModal() {
+      document.getElementById('api-config-modal').classList.add('hidden');
+    }
+
+    async function saveApiConfig() {
+      const inp = document.getElementById('custom-gemini-key');
+      const modSel = document.getElementById('custom-gemini-model');
+      const beInp = document.getElementById('custom-backend-url');
+      const admInp = document.getElementById('custom-admin-key');
+      state.customGeminiKey = inp ? inp.value.trim() : '';
+      state.customGeminiModel = modSel ? modSel.value : 'gemini-3.8-flash';
+      state.backendUrl = beInp ? beInp.value.trim() : '';
+      state.adminApiKey = admInp ? admInp.value.trim() : '';
+      saveState();
+      closeApiConfigModal();
+      if (state.backendUrl) {
+        await syncOrdersFromBackend(false);
+      }
+      showToast(state.backendUrl ? 'Đã lưu cấu hình & đồng bộ đơn hàng từ Backend!' : 'Đã lưu cấu hình hệ thống.', 'success');
+    }
+
+    setInterval(() => {
+      if (getBackendBaseUrl()) {
+        syncOrdersFromBackend(true);
+      }
+    }, 6000);
+
+    function saveMarketingToHistory(brandName, niche, p1, p2, p3) {
+      if (!Array.isArray(state.marketingHistory)) state.marketingHistory = [];
+      const item = {
+        id: 'MKT-' + Date.now().toString().slice(-4),
+        brandName,
+        niche,
+        createdAt: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }),
+        p1,
+        p2,
+        p3
+      };
+      state.marketingHistory.unshift(item);
+      state.marketingHistory = state.marketingHistory.slice(0, 6);
+      saveState();
+      renderMarketingHistory();
+    }
+
+    function renderMarketingHistory() {
+      const list = document.getElementById('mkt-history-list');
+      if (!list) return;
+      const items = state.marketingHistory || [];
+      if (items.length === 0) return;
+
+      list.innerHTML = items.map(it => `
+        <div class="p-4 rounded-2xl bg-gray-900/90 border border-gray-800 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white">${escapeHtml(it.brandName)}</span>
+            <span class="text-[11px] text-cyan-400 font-mono">${escapeHtml(it.id)} • ${escapeHtml(it.createdAt)}</span>
+          </div>
+          <div class="text-[11px] text-gray-400">Ngành: ${escapeHtml(it.niche)}</div>
+          <p class="text-xs text-gray-300 line-clamp-3 whitespace-pre-line">${escapeHtml(it.p1)}</p>
+        </div>
+      `).join('');
+    }
+
+    function exportMarketingMarkdown() {
+      const brand = (state.lastStrategyData && state.lastStrategyData.brandName) || document.getElementById('logo-brand-text').value || 'Thương Hiệu';
+      const p1 = document.getElementById('mkt-post-1').textContent.trim();
+      const p2 = document.getElementById('mkt-post-2').textContent.trim();
+      const p3 = document.getElementById('mkt-post-3').textContent.trim();
+
+      const md = `# KẾ HOẠCH MARKETING TỰ ĐỘNG — ${brand.toUpperCase()}
+*Đơn vị thực hiện: Công ty Nguyễn Minh (PULSE-04 AI 24/7)*
+
+## 1. Bài Đăng Ra Mắt Thương Hiệu
+${p1}
+
+## 2. Kịch Bản Video Ngắn TikTok / Reels
+${p2}
+
+## 3. Lộ Trình Triển Khai 7 Ngày
+${p3}
+`;
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Marketing-Campaign-${brand.replace(/\s+/g, '-')}.md`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Đã xuất kế hoạch Marketing định dạng .MD!', 'success');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderLiveLogos();
+      renderStoreProducts();
+      renderMarketingHistory();
+      if (getBackendBaseUrl()) {
+        syncOrdersFromBackend(true);
+      }
+    });
+  </script>
+</body>
+</html>
